@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Banb Haiti</title>
+<meta name="description" content="Banb Haiti est une plateforme haïtienne de vente locale avec gestion des produits, commandes, paiements directs, livraison et assistance.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f0e2c7">
+<link rel="icon" href="data:image/jpeg;base64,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" type="image/jpeg">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f6f6f6;--card:#fff;--tx:#111;--mu:#242424;--pr:#ead2a3;--prt:#111;--bd:#c9c9c9;--wa:#f2d0a6;--er:#111}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.45}
+header{background:#f0e2c7;color:#111;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+header b{font-size:1.1rem}header small{opacity:.85}
+nav{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:var(--card);border-bottom:1px solid var(--bd)}
+nav button{white-space:nowrap;border:1px solid var(--bd);background:transparent;color:var(--tx);padding:8px 14px;border-radius:20px;font:inherit;cursor:pointer}
+nav button.on{background:var(--pr);color:var(--prt);border-color:var(--pr)}
+main{max-width:1100px;margin:0 auto;padding:14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:12px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.grid .card{margin:0}
+img.p{width:100%;height:140px;object-fit:cover;border-radius:8px;background:var(--bd)}
+h2{font-size:1.15rem;margin:6px 0 10px}h3{margin:0 0 4px;font-size:1rem}
+input,select,textarea{width:100%;padding:10px;margin:4px 0 8px;border:1px solid var(--bd);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit}
+input::placeholder,textarea::placeholder{color:#333;opacity:1}
+label{font-size:.85rem;color:var(--mu)}
+.b{background:var(--pr);color:var(--prt);border:0;padding:9px 14px;border-radius:8px;font:inherit;cursor:pointer;margin:2px 4px 2px 0}
+.b.s{background:transparent;color:#111;border:1px solid #111}.b.d{background:#f2b8b5;color:#111}
+.mu{color:var(--mu);font-size:.88rem}.tag{display:inline-block;padding:2px 9px;border-radius:12px;font-size:.78rem;background:var(--bd)}
+.tag.ok{background:var(--pr);color:#111}.tag.wa{background:var(--wa);color:#111}
+.msg{padding:6px 10px;border-radius:8px;background:var(--bg);margin:4px 0;font-size:.9rem}
+.row{display:flex;gap:6px;align-items:center}.row input{margin:0}
+a{color:#111}.er{color:#111;font-weight:650}
+.hb{background:transparent;border:1px solid currentColor;color:inherit;border-radius:8px;padding:6px 10px;font:inherit;cursor:pointer}
+#cb:not(:empty){background:#f2b8b5;color:#111;border-radius:10px;padding:0 6px;font-size:.75rem;margin-left:4px}
+.hero{background:linear-gradient(135deg,#f6eddd,#e9d3a9);color:#111;border-radius:14px;padding:18px;margin-bottom:12px}.hero h2{margin:0}.hero p{margin:4px 0 0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px}.chips button{white-space:nowrap;border:1px solid var(--bd);background:var(--card);color:var(--tx);padding:7px 13px;border-radius:20px;font:inherit;cursor:pointer}.chips button.on{background:var(--pr);color:var(--prt);border-color:var(--pr)}
+.pg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:700px){.pg{grid-template-columns:repeat(4,1fr);gap:14px}}
+.pt{background:var(--card);border:1px solid var(--bd);border-radius:10px;overflow:hidden}.pt img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;cursor:pointer}
+.pi{padding:8px}.pn{font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pr{font-weight:700;color:#111;margin:2px 0 6px}.pi .b{width:100%;margin:0}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:50;overflow:auto;padding:12px}.ov .bx{background:var(--card);max-width:960px;margin:0 auto;border-radius:14px;padding:14px;display:grid;gap:14px}@media(min-width:700px){.ov .bx{grid-template-columns:1.2fr 1fr}}
+.zw{overflow:hidden;border-radius:10px;background:var(--bg)}.zw img{width:100%;max-height:78vh;object-fit:contain;display:block;cursor:zoom-in;transition:transform .2s}.zw img.z{transform:scale(1.9);cursor:zoom-out}
+.toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:var(--pr);color:#111;padding:10px 16px;border-radius:20px;z-index:60}
+.ci{display:flex;gap:10px;align-items:center}.ci img{width:70px;height:88px;object-fit:cover;border-radius:8px}
+body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 50% -18%,#e7e7e7 0,transparent 46%),var(--bg);line-height:1.55}
+header{position:sticky;top:0;z-index:20;background:rgba(240,226,199,.98);backdrop-filter:blur(14px);padding:14px clamp(14px,4vw,36px);box-shadow:0 8px 26px #0002}
+header b{font-size:1.25rem;letter-spacing:-.03em}header small{display:inline-block;margin-top:2px;max-width:48vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+header .row{gap:8px}header .hb{border-color:#555;background:#fff;color:#111;transition:background .16s ease,transform .16s ease}header .hb:hover{background:#eee;transform:translateY(-1px)}
+nav{position:sticky;top:64px;z-index:15;justify-content:center;box-shadow:0 5px 16px #0002}
+nav button{padding:9px 16px;border-color:transparent;transition:background .16s ease,color .16s ease}
+main{max-width:1180px;padding:clamp(18px,3vw,34px) clamp(14px,3vw,28px)}
+.card,.pt{border-color:#e5ddd0;border-radius:16px;box-shadow:0 8px 24px #00000010;transition:box-shadow .18s ease,transform .18s ease}
+.grid .card:hover,.pt:hover{box-shadow:0 14px 32px #0000001c;transform:translateY(-2px)}
+h2{font-size:clamp(1.25rem,2vw,1.55rem);letter-spacing:-.025em;margin:8px 0 16px}
+.hero{background:radial-gradient(ellipse at 90% 0,#fff9,transparent 45%),linear-gradient(125deg,#f6eddd,#e9d3a9);color:#111;border-radius:22px;padding:clamp(24px,5vw,48px);box-shadow:0 18px 40px #0002}
+.hero h2{font-size:clamp(1.7rem,4vw,2.4rem);letter-spacing:-.045em}.hero p{max-width:560px;font-size:1.02rem}
+input,select,textarea{border-color:#e3dacd;border-radius:10px;transition:border-color .15s,box-shadow .15s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pr);box-shadow:0 0 0 3px #1717171a}
+.b{border-radius:10px;font-weight:650;transition:filter .15s,transform .15s}.b:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.pt img{aspect-ratio:4/4.5}.pi{padding:12px}
+.msg{padding:10px 12px;border:1px solid var(--bd);border-radius:12px}
+.msg-text{font-weight:650;white-space:pre-wrap;overflow-wrap:anywhere}
+.file-input{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;clip-path:inset(50%);border:0}
+.file-select{display:inline-block;padding:8px 12px;border:1px solid #111;border-radius:10px;background:var(--pr);color:#111;font-weight:650;cursor:pointer}
+.file-name{display:inline-block;margin:4px 8px;color:#111;font-size:.85rem;overflow-wrap:anywhere}
+.order-filter-tabs{margin:8px 0 16px}
+.order-filter-tabs button{font-size:.88rem}
+.conversation{background:var(--card);border:1px solid var(--bd);border-radius:16px;margin-bottom:12px;box-shadow:0 8px 24px #00000010}
+.conversation summary{list-style:none;cursor:pointer;padding:14px;display:grid;gap:5px}
+.conversation summary::-webkit-details-marker{display:none}
+.conversation[open] summary{border-bottom:1px solid var(--bd)}
+.conversation-head{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.conversation-preview{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.conversation-content{padding:10px 14px}
+.msg img{display:block;max-width:min(100%,360px);max-height:300px;object-fit:contain;border-radius:10px;margin-top:8px}
+.msg-compose{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:end;margin-top:10px}
+.msg-compose textarea{min-height:44px;max-height:140px;margin:0}
+.msg-tools{grid-column:1/-1;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.msg-tools input{max-width:280px;margin:0}
+.login-admin-note{padding:12px 14px;border:1px solid #e5ddd0;border-radius:12px;background:var(--bg);margin-top:12px}
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--bd)}
+#bot-launch{position:fixed;right:18px;bottom:18px;z-index:40;border:0;border-radius:999px;background:var(--pr);color:#111;padding:13px 17px;font:inherit;font-weight:700;box-shadow:0 6px 24px #0003;cursor:pointer}
+#bot-panel{position:fixed;right:18px;bottom:76px;z-index:40;width:min(380px,calc(100vw - 28px));max-height:70vh;overflow:auto;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:14px;box-shadow:0 10px 36px #0003}
+#bot-panel .bot-log{max-height:38vh;overflow:auto;margin:8px 0}
+.install-dialog{display:block!important;max-width:560px!important}
+.install-dialog p{padding:10px;border:1px solid var(--bd);border-radius:10px}
+.install-dialog .mu{margin-bottom:0}
+.install-app-btn{white-space:nowrap}
+.bot-line{padding:8px 10px;margin:6px 0;border-radius:10px;background:var(--bg)}
+.bot-line.user{background:#f1e8dc}
+.similar-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+.similar-grid button{border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);padding:6px;text-align:left;cursor:pointer}
+.similar-grid img{width:100%;height:90px;object-fit:cover;border-radius:7px}
+@media(max-width:640px){header{gap:4px;padding:10px 12px}header .row{gap:5px}header .hb{padding:6px 8px;font-size:.82rem}.install-app-btn{padding:6px;font-size:.76rem}nav{top:57px;justify-content:flex-start}main{padding-top:18px}}
+#demoToggle{position:fixed;left:12px;bottom:12px;z-index:45;padding:5px 9px;font-size:.75rem;line-height:1.2;background:#fff;color:#111;box-shadow:0 2px 8px #0002}
+</style>
+</head>
+<body>
+<header><div><b>Banb Haiti</b><br><small id="who"></small></div><div class="row"><select class="hb" id="demoRole" style="display:none" onchange="switchDemo(this.value)"><option value="kliyan">Démo : Client</option><option value="vande">Démo : Vendeur</option><option value="livre">Démo : Livreur</option><option value="admin">Démo : Administrateur</option></select><button class="hb install-app-btn" id="installAppBtn" type="button" onclick="installApp()" aria-label="Installer l’application Banb">Installer Banb</button><button class="hb" id="demoToggle" onclick="toggleDemo()" style="display:none">Mode démonstration</button><button class="hb" onclick="refreshApp()">Actualiser</button><button class="hb" onclick="go('Panier')">🛒 Panier<span id="cb"></span></button><button class="hb" id="out">Connexion</button></div></header>
+<nav id="nav"></nav>
+<main id="app"></main>
+<button id="bot-launch" onclick="toggleBot()">Aide et assistance</button>
+<section id="bot-panel" hidden></section>
+<script>
+var CONFIGURED=false;
+var db=null;
+var PREVIEW_DEMO=true;
+var ACC_KEY='ml-accounts-v1';
+function accList(){try{var l=JSON.parse(localStorage.getItem(ACC_KEY)||'[]');return Array.isArray(l)?l:[]}catch(e){return[]}}
+function accSave(l){try{localStorage.setItem(ACC_KEY,JSON.stringify(l.slice(0,6)))}catch(e){}}
+function accRemember(session,p){
+  if(!session||!session.user)return;
+  var l=accList(),i=l.findIndex(function(a){return a.id===session.user.id}),entry={id:session.user.id,email:session.user.email||(p&&p.email)||'',name:(p&&p.name)||'',role:(p&&p.role)||'',access_token:session.access_token,refresh_token:session.refresh_token};
+  if(i>=0)l[i]=entry;else l.push(entry);
+  accSave(l)
+}
+function accForget(id){accSave(accList().filter(function(a){return a.id!==id}))}
+if(db)db.auth.onAuthStateChange(function(ev,sess){
+  if(!sess||!sess.user||(ev!=='TOKEN_REFRESHED'&&ev!=='SIGNED_IN'))return;
+  var l=accList(),a=l.find(function(x){return x.id===sess.user.id});
+  if(a){a.access_token=sess.access_token;a.refresh_token=sess.refresh_token;accSave(l)}
+});
+var S={users:[],products:[],orders:[],msgs:[],support:[],me:null,cart:[]},V='Akèy',AM=false,NX='',Q='',CAT='Tout',DEMO=false,ADMIN_LOGIN=false,PAYMENT='MonCash',PAY_OTHER='',BOT_OPEN=false,BOT_LOG=[],EDIT_ORDER_ID=null,EDIT_CART=[],PENDING_EMAIL='',ACTIVE_ORDER_FILTER='all',HISTORY_ORDER_FILTER='all';
+var rtChannel=null,rtUser=null,refreshTimer=null;
+var PAGE_SIZE=100,PRODUCT_OFFSET=0,PRODUCT_HAS_MORE=false,ORDER_OFFSET=0,ORDER_HAS_MORE=false;
+try{var r=localStorage.getItem('ml1');if(r){var old=JSON.parse(r);S.cart=old.cart||[]}}catch(e){}
+function save(){try{if(DEMO)localStorage.setItem('ml-demo-v1',JSON.stringify(S));else localStorage.setItem('ml1',JSON.stringify({cart:S.cart}))}catch(e){}}
+var $=function(s){return document.querySelector(s)};
+function uid(){return Math.random().toString(36).slice(2,8).toUpperCase()}
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function fileName(id){var input=$('#'+id),output=$('#'+id+'-name');if(output)output.textContent=input.files[0]?input.files[0].name:'Aucun fichier sélectionné'}
+function filePicker(id,label,accept){return '<label class="file-select" for="'+esc(id)+'">'+esc(label)+'</label><span class="file-name" id="'+esc(id)+'-name">Aucun fichier sélectionné</span><input id="'+esc(id)+'" class="file-input" onchange="fileName(\''+esc(id)+'\')" type="file" accept="'+esc(accept)+'">'}
+function U(id){return S.users.find(function(u){return u.id==id})||function(){var p=S.products.find(function(x){return x.vid==id});return p?{id:id,name:p.vendor_name||'Vande',biz:p.vendor_name||'',phone:''}:{name:'?',phone:''}}()}
+function me(){return S.users.find(function(u){return u.id==S.me})}
+function dbRole(r){return{ kliyan:'client',vande:'vendor',livre:'courier',admin:'admin'}[r]||'client'}
+function appRole(r){return{client:'kliyan',vendor:'vande',courier:'livre',admin:'admin'}[r]||'kliyan'}
+function roleLabel(role){return{client:'Client',kliyan:'Client',vendor:'Vendeur',vande:'Vendeur',courier:'Livreur',livre:'Livreur',admin:'Administrateur'}[role]||'Utilisateur'}
+function profileRow(p){return{id:p.id,role:appRole(p.role),name:p.name||'',phone:p.phone||'',email:p.email||'',biz:p.biz||'',addr:p.addr||'',idn:p.id_number||'',photo:p.photo||'',ok:!!p.approved,active:p.active!==false,pos:p.lat==null||p.lng==null?null:{lat:p.lat,lng:p.lng},acc:p.pos_accuracy==null?null:p.pos_accuracy,posAt:p.pos_updated_at||null,nw:!!p.notify_whatsapp,ns:!!p.notify_sms}}
+function productRow(p){return{id:p.id,vid:p.vendor_id,name:p.name,price:Number(p.price),q:p.qty,desc:p.descr||'',cat:p.cat||'',img:p.img||'',sizes:Array.isArray(p.sizes)?p.sizes:[],vendor_name:p.vendor_name||''}}
+function orderRow(o){return{id:o.id,code:o.code,cid:o.client_id,vid:o.vendor_id,lid:o.courier_id,items:o.items||[],total:Number(o.total),paymentMethod:o.payment_method||'MonCash',st:o.status,t:new Date(o.created_at).getTime(),archivedAt:o.archived_at?new Date(o.archived_at).getTime():null}}
+function messageRow(m){return{id:m.id,oid:m.order_id,from:m.sender_id,txt:m.body,photo_path:m.photo_path||null,t:new Date(m.created_at).getTime(),sys:!!m.sys,archivedAt:m.archived_at?new Date(m.archived_at).getTime():null}}
+function applyFrench(root){
+  var pairs=[
+    ['Vant ak achte lokal','Achetez local, soutenez les producteurs'],['Jwenn pi bon pwodwi nan men vande ayisyen, ak livrezon rapid.','Découvrez les produits haïtiens et faites-vous livrer rapidement.'],['Achive kòmand','Archiver la commande'],
+    ['Pwodwi disponib','Produits disponibles'],['Pa gen pwodwi ki koresponn.','Aucun produit ne correspond à votre recherche.'],['Pa gen pwodwi pou kounye a.','Aucun produit pour le moment.'],
+    ['Ajoute yon pwodwi','Ajouter un produit'],['Non antrepriz','Nom de l’entreprise'],['Non antrepriz (si genyen)','Nom de l’entreprise (facultatif)'],['Non konplè','Nom complet'],['Nimero telefòn','Numéro de téléphone'],['Imèl','E-mail'],['Modpas (omwen 6 karaktè)','Mot de passe (6 caractères minimum)'],['Adrès','Adresse'],['Ki kalite kont?','Type de compte'],['Kliyan','Client'],['Vande','Vendeur'],['Efase','Supprimer'],
+    ['Pwodwi disponib','Produits disponibles'],['Chèche yon pwodwi...','Rechercher un produit…'],['Tout','Tout'],['Rad','Vêtements'],['Soulye','Chaussures'],['Bote ak bèlte','Beauté'],['Manje','Alimentation'],['Elektwonik','Électronique'],['Kay','Maison'],['Lòt','Autre'],
+    ['Kòmande','Commander'],['Ajoute kèk pwodwi pou kòmanse.','Ajoutez des produits pour commencer.'],['Kontinye achte','Continuer mes achats'],['Panier ou vid','Votre panier est vide'],['Panier mwen','Mon panier'],['Total:','Total :'],['Pase komand','Passer la commande'],['Konekte pou pase komand','Connectez-vous pour commander'],['Chak vande resevwa yon komand apa. Ou peye vande a dirèkteman sou MonCash apre li valide komand lan.','Chaque vendeur reçoit une commande distincte. Le paiement se fait directement au vendeur via MonCash après validation.'],
+    ['Stock mwen','Mon stock'],['Pa gen pwodwi ankò.','Aucun produit pour le moment.'],['Non','Nom'],['Pri (Goud)','Prix (gourdes)'],['Kantite','Quantité'],['Kategori','Catégorie'],['Detay','Description'],['Foto (obligatwa)','Photo (obligatoire)'],['Sove','Enregistrer'],['Sèlman kont kliyan ka kòmande.','Seuls les comptes clients peuvent commander.'],['Ranpli tout chan yo epi ajoute yon foto.','Remplissez tous les champs et ajoutez une photo.'],['Stock pa sifi pou','Stock insuffisant pour'],['Pa ka jwenn pozisyon. Pèmèt aksè GPS.','Position introuvable. Autorisez l’accès au GPS.'],['GPS pa disponib sou aparèy sa a.','Le GPS n’est pas disponible sur cet appareil.'],['Pa ka jwenn pozisyon. Pèmèt aksè GPS.','Position introuvable. Autorisez l’accès au GPS.'],['Stock limite:','Stock limité :'],['nan stock','en stock'],
+    ['Komand an kou','Commandes en cours'],['Pa gen komand an kou.','Aucune commande en cours.'],['Livrezon mwen','Mes livraisons'],['Istorik','Historique'],['Pa gen istorik.','Aucun historique.'],['Mesaj ak prèv','Messages et justificatifs'],['Ekri yon mesaj','Écrire un message'],    ['Voye','Envoyer'],['Tout mesaj (swivi pou evite diskisyon)','Tous les messages (suivi)'],['Sistèm','Système'],['disponib','disponible'],
+    ['Pwofil mwen','Mon profil'],['Pozisyon GPS','Position GPS'],['Mete pozisyon mwen ajou','Actualiser ma position'],['Poko gen pozisyon.','Aucune position enregistrée.'],['Dènye pozisyon:','Dernière position :'],['Itilizatè','Utilisateurs'],['an atant','en attente'],['valide','validé'],['Sispann kont','Suspendre le compte'],['Valide kont','Valider le compte'],['ap tann validasyon','en attente de validation'],['Antrepriz:','Entreprise :'],['Telefòn:','Téléphone :'],['Adrès:','Adresse :'],['Kont:','Compte :'],['Imèl:','E-mail :'],['Kliyan:','Client :'],['Vande:','Vendeur :'],['Livre:','Livreur :'],
+    ['Kreye yon kont','Créer un compte'],['Retounen','Retour'],['Enskripsyon','Inscription'],['Antre','Se connecter'],['Koneksyon an sèvi ak Supabase Auth.','La connexion est sécurisée par Supabase Auth.'],['Kreye yon kont','Créer un compte'],['Kont ou poko valide pa admin.','Votre compte attend la validation de l’administration.'],['Admin ap valide kont ou anvan ou ka kòmanse.','L’administration validera votre compte avant son activation.'],['Mwen aksepte kondisyon itilizasyon yo','J’accepte les conditions d’utilisation.'],['Nimero kat idantifikasyon oswa paspò','Numéro de pièce d’identité ou de passeport'],['Foto ou','Votre photo'],
+    ['Nouvo','Nouvelle'],['Valide, ap tann peyman','Validée, en attente de paiement'],['Kliyan di li peye','Paiement déclaré par le client'],['Peyman valide','Paiement confirmé'],['Ap livre','En cours de livraison'],['Anile','Annulée'],['Valide komand','Valider la commande'],['Anile','Annuler'],['Valide peyman','Confirmer le paiement'],['Chwazi yon livre','Choisir un livreur'],['Voye bay livre','Assigner au livreur'],['Mwen livre tèt mwen','Je livre moi-même'],['Mwen peye','J’ai payé'],['Mwen livre li','Livraison effectuée'],
+    ['Demo lokal','Démo locale'],['Sòti demo','Quitter la démo'],['Soti','Déconnexion'],['Konekte','Connexion'],['DEMO lokal','DÉMO locale'],['done yo rete sou aparèy sa a','données enregistrées sur cet appareil'],['Peyman an fèt dirèkteman ak vande a (MonCash) apre li valide komand lan.','Le paiement se fait directement au vendeur via MonCash après validation de la commande.'],['Ajoute nan panier','Ajouté au panier'],['Komand voye bay vande yo','Commande transmise au vendeur'],['Panier ou vid.','Votre panier est vide.'],['Petyonvil','Pétion-Ville'],['Delma','Delmas'],
+    ['Admin Demo','Administrateur démo'],['Ana Demo','Ana Démo'],['Boutik Marie','Boutique Marie'],['Ti Mache Jean','Marché Jean'],['Demo: Kliyan','Démo : Client'],['Demo: Vande','Démo : Vendeur'],['Demo: Livre','Démo : Livreur'],['Demo: Admin','Démo : Administrateur']
+  ];
+  var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),node;
+  while((node=walker.nextNode())){
+    var value=node.nodeValue,trimmed=value.trim();if(!trimmed)continue;
+    for(var i=0;i<pairs.length;i++)if(trimmed.indexOf(pairs[i][0])>=0)trimmed=pairs[i][0]=='disponib'?trimmed.replace(/\bdisponib\b/g,pairs[i][1]):trimmed.split(pairs[i][0]).join(pairs[i][1]);
+    trimmed=trimmed.replace(/\bVantè\b/g,'Vendeur').replace(/\bVande\b/g,'Vendeur').replace(/\bvande\b/g,'vendeur').replace(/\bKliyan\b/g,'Client').replace(/\bkliyan\b/g,'client').replace(/\blivre\b/g,'livreur').replace(/\bAkèy\b/g,'Accueil').replace(/\bPanier\b/g,'Panier').replace(/\bKomand\b/g,'Commandes').replace(/\bMesaj\b/g,'Messages').replace(/\bMwen\b/g,'Mon profil').replace(/\bItilizatè\b/g,'Utilisateurs').replace(/\bLivrezon\b/g,'Livraison').replace(/\bIstorik\b/g,'Historique').replace(/\bvalide\b/g,'validé').replace(/\banile\b/g,'annulée').replace(/\bNouvo\b/g,'Nouvelle');
+    node.nodeValue=value.replace(value.trim(),trimmed)
+  }
+  root.querySelectorAll('[placeholder]').forEach(function(el){var v=el.getAttribute('placeholder');if(v==='Ekri yon mesaj')el.setAttribute('placeholder','Écrire un message');if(v==='Chèche yon pwodwi...')el.setAttribute('placeholder','Rechercher un produit…')});
+}
+function actionError(err,id){console.error(err);var el=id&&$('#'+id);if(el)el.textContent=err.message||'Erreur de connexion.';else toast('Erreur : '+(err.message||'connexion Supabase'))}
+function setupRealtime(uid){
+  var current=me(),role=current&&current.role,channelKey=uid?uid+':'+role:null;
+  if(rtUser===channelKey)return;
+  rtUser=channelKey;
+  if(rtChannel){db.removeChannel(rtChannel);rtChannel=null}
+  if(!uid||role==='admin')return;
+  function changed(){clearTimeout(refreshTimer);refreshTimer=setTimeout(function(){loadRemote().catch(function(e){actionError(e)})},300)}
+  var channel=db.channel('mache-lokal-'+uid),orderColumn={kliyan:'client_id',vande:'vendor_id',livre:'courier_id'}[role];
+  if(orderColumn)channel=channel.on('postgres_changes',{event:'*',schema:'public',table:'orders',filter:orderColumn+'=eq.'+uid},changed);
+  channel=channel.on('postgres_changes',{event:'*',schema:'public',table:'notifications',filter:'user_id=eq.'+uid},changed);
+  rtChannel=channel.subscribe(function(status,error){if(status==='CHANNEL_ERROR'||status==='TIMED_OUT')actionError(error||new Error('La connexion temps réel à Supabase a été interrompue.'))})
+}
+async function loadRemote(){
+  var sr=await db.auth.getSession();if(sr.error)throw sr.error;
+  var session=sr.data.session,user=session&&session.user;
+  if(user){
+    var status=await db.rpc('my_account_is_active');if(status.error)throw status.error;
+    if(!status.data){
+      var signedOut=await db.auth.signOut();if(signedOut.error)throw signedOut.error;accForget(user.id);
+      setupRealtime(null);S={users:[],products:[],orders:[],msgs:[],support:[],me:null,cart:S.cart||[]};V='Konekte';AM=false;render();
+      var loginError=$('#le');if(loginError)loginError.textContent='Ce compte est désactivé dans Banb. Les informations de connexion et les commandes ne sont pas supprimées.';
+      return
+    }
+  }
+  var pr=await db.from('products').select('*').order('created_at',{ascending:false}).range(0,PAGE_SIZE-1);if(pr.error)throw pr.error;
+  PRODUCT_OFFSET=(pr.data||[]).length;PRODUCT_HAS_MORE=PRODUCT_OFFSET===PAGE_SIZE;
+  var productRows=pr.data||[],cartIds=S.cart.map(function(c){return c.pid});
+  if(cartIds.length){
+    var cartProducts=await db.from('products').select('*').in('id',cartIds);if(cartProducts.error)throw cartProducts.error;
+    var present=productRows.map(function(p){return p.id});
+    (cartProducts.data||[]).forEach(function(p){if(present.indexOf(p.id)<0)productRows.push(p)})
+  }
+  var previousUser=S.me;
+  S.products=productRows.map(productRow);S.me=user?user.id:null;S.users=[];S.orders=[];S.msgs=[];
+  if(previousUser!==S.me){S.support=[];BOT_LOG=[];BOT_SUPPORT_USER_ID=null;BOT_ERROR=''}
+  if(user){
+    var profileResult=await db.rpc('list_visible_profiles');if(profileResult.error)throw profileResult.error;
+    S.users=(profileResult.data||[]).map(profileRow);
+    var own=S.users.find(function(x){return x.id==user.id}),photo=user.user_metadata&&user.user_metadata.photo;
+    if(own)accRemember(session,own);
+    if(own&&photo&&!own.photo){var savedPhoto=await db.from('profiles').update({photo:photo}).eq('id',user.id);if(savedPhoto.error)throw savedPhoto.error;own.photo=photo}
+    if(own&&user.email&&own.email!==user.email){var se=await db.from('profiles').update({email:user.email}).eq('id',user.id);if(!se.error)own.email=user.email}
+    var courierResult=await db.from('couriers').select('*');if(courierResult.error)throw courierResult.error;
+    (courierResult.data||[]).forEach(function(c){if(!S.users.some(function(x){return x.id==c.id}))S.users.push({id:c.id,role:'livre',name:c.name||'',phone:c.phone||'',ok:true})});
+    var orderQuery=db.from('orders').select('*').order('created_at',{ascending:false}).range(0,PAGE_SIZE-1),orderColumn={kliyan:'client_id',vande:'vendor_id',livre:'courier_id'}[own&&own.role];
+    if(orderColumn)orderQuery=orderQuery.eq(orderColumn,user.id);
+    var orderResult=await orderQuery;if(orderResult.error)throw orderResult.error;
+    ORDER_OFFSET=(orderResult.data||[]).length;ORDER_HAS_MORE=ORDER_OFFSET===PAGE_SIZE;
+    S.orders=(orderResult.data||[]).map(orderRow);
+    if(S.orders.length){
+      var messageResult=await db.from('messages').select('*').in('order_id',S.orders.map(function(o){return o.id})).order('created_at',{ascending:false}).limit(500);
+      if(messageResult.error)throw messageResult.error;
+      S.msgs=(messageResult.data||[]).map(messageRow);
+    }
+    var photoPaths=S.msgs.filter(function(m){return m.photo_path}).map(function(m){return m.photo_path});
+    if(photoPaths.length){try{var signed=await db.storage.from('message-photos').createSignedUrls(photoPaths,3600);if(signed.error)throw signed.error;var urlByPath={};(signed.data||[]).forEach(function(x){if(x.signedUrl)urlByPath[x.path]=x.signedUrl});S.msgs.forEach(function(m){if(m.photo_path&&urlByPath[m.photo_path])m.photo_url=urlByPath[m.photo_path]})}catch(x){console.warn('Photos indisponibles',x)}}
+  }else{
+    ORDER_OFFSET=0;ORDER_HAS_MORE=false
+  }
+  setupRealtime(user?user.id:null);
+  render()
+}
+function pageControls(){
+  if(DEMO)return '';
+  var h='';
+  if(PRODUCT_HAS_MORE&&['Akèy','Stock','Produits'].indexOf(V)>=0)h+='<button class="b s" onclick="loadMoreProducts()">Charger plus de produits</button>';
+  if(ORDER_HAS_MORE&&['Komand','Livrezon','Istorik','Mesaj','Achiv admin'].indexOf(V)>=0)h+='<button class="b s" onclick="loadMoreOrders()">Charger plus de commandes</button>';
+  return h?'<div class="row" style="justify-content:center;margin:16px 0">'+h+'</div>':''
+}
+async function loadMoreProducts(){
+  try{
+    var result=await db.from('products').select('*').order('created_at',{ascending:false}).range(PRODUCT_OFFSET,PRODUCT_OFFSET+PAGE_SIZE-1);
+    if(result.error)throw result.error;
+    var rows=result.data||[],known=S.products.map(function(p){return p.id});
+    rows.forEach(function(p){if(known.indexOf(p.id)<0)S.products.push(productRow(p))});
+    PRODUCT_OFFSET+=rows.length;PRODUCT_HAS_MORE=rows.length===PAGE_SIZE;render()
+  }catch(e){actionError(e)}
+}
+async function loadMoreOrders(){
+  var u=me();if(!u)return;
+  try{
+    var query=db.from('orders').select('*').order('created_at',{ascending:false}).range(ORDER_OFFSET,ORDER_OFFSET+PAGE_SIZE-1),column={kliyan:'client_id',vande:'vendor_id',livre:'courier_id'}[u.role];
+    if(column)query=query.eq(column,u.id);
+    var result=await query;if(result.error)throw result.error;
+    var rows=result.data||[],known=S.orders.map(function(o){return o.id});
+    rows.forEach(function(o){if(known.indexOf(o.id)<0)S.orders.push(orderRow(o))});
+    ORDER_OFFSET+=rows.length;ORDER_HAS_MORE=rows.length===PAGE_SIZE;
+    var ids=rows.map(function(o){return o.id});
+    if(ids.length){
+      var messages=await db.from('messages').select('*').in('order_id',ids).order('created_at',{ascending:false}).limit(500);
+      if(messages.error)throw messages.error;
+      var mapped=(messages.data||[]).map(messageRow);S.msgs=S.msgs.concat(mapped);
+      var paths=mapped.filter(function(m){return m.photo_path}).map(function(m){return m.photo_path});
+      if(paths.length){var signed=await db.storage.from('message-photos').createSignedUrls(paths,3600);if(signed.error)throw signed.error;var urls={};(signed.data||[]).forEach(function(x){if(x.signedUrl)urls[x.path]=x.signedUrl});mapped.forEach(function(m){if(m.photo_path&&urls[m.photo_path])m.photo_url=urls[m.photo_path]})}
+    }
+    render()
+  }catch(e){actionError(e)}
+}
+function boot(){
+  if(PREVIEW_DEMO){if(!DEMO)toggleDemo();else render();return}
+  if(CONFIGURED){
+    if(!db){$('#app').innerHTML='<div class="card"><h2>Connexion indisponible</h2><p class="er">La bibliothèque Supabase n’a pas pu être chargée. Vérifiez votre connexion Internet et rechargez la page.</p></div>';return}
+    loadRemote().catch(function(e){actionError(e);render()});
+    return
+  }
+  if(!DEMO)toggleDemo();else render()
+}
+async function refreshApp(){
+  if(DEMO){render();return}
+  try{await loadRemote();toast('Données actualisées.')}catch(e){actionError(e)}
+}
+function money(n){return Number(n).toLocaleString('fr-FR')+' G'}
+function img(f,cb){var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var c=document.createElement('canvas'),k=Math.min(1,400/i.width);c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.7))};i.src=r.result};r.readAsDataURL(f)}
+async function uploadProductPhoto(dataUrl){
+  var blob=await fetch(dataUrl).then(function(response){return response.blob()}),path=S.me+'/'+Date.now()+'-'+uid()+'.jpg',storage=db.storage.from('product-images'),uploaded=await storage.upload(path,blob,{contentType:'image/jpeg',upsert:false});
+  if(uploaded.error)throw uploaded.error;
+  return{path:path,url:storage.getPublicUrl(path).data.publicUrl}
+}
+var ST={nouvo:['Nouvelle','wa'],valide:['Validée, en attente de paiement',''],peye_kliyan:['Paiement déclaré par le client','wa'],peye:['Paiement confirmé','ok'],livrezon:['En cours de livraison','ok'],livre:['Livrée','ok'],anile:['Annulée','']};
+var NAV={kliyan:['Akèy','Panier','Komand','Mesaj','Mwen'],vande:['Stock','Komand','Mesaj','Istorik','Mwen'],livre:['Livrezon','Mesaj','Istorik','Mwen'],admin:['Itilizatè','Produits','Komand','Mesaj','Achiv admin','Mwen']};
+function viewLabel(view){return{Akèy:'Accueil',Panier:'Panier',Komand:'Commandes',Mesaj:'Messages',Mwen:'Mon profil',Itilizatè:'Utilisateurs',Achiv:'Archives administrateur',Produits:'Produits',Stock:'Stock',Livrezon:'Livraison',Istorik:'Historique','Achiv admin':'Archives administrateur'}[view]||view}
+function sys(oid,txt,from){S.msgs.push({id:uid(),oid:oid,from:from||'sistèm',txt:txt,t:Date.now()})}
+function go(v){V=v;ORDER_Q='';if(v=='Mwen')PROF_TAB='';render();var u=me();if(v=='Achiv admin'&&u&&u.role=='admin'&&!DEMO)loadSupport().then(function(){if(V=='Achiv admin')render()})}
+function render(){
+  S.products.forEach(function(p){if(!Array.isArray(p.sizes))p.sizes=[]});if(!Array.isArray(S.support))S.support=[];
+  var u=me(),cn=S.cart.reduce(function(a,c){return a+c.qty},0);
+  $('#cb').textContent=cn||'';$('#out').textContent=u?'Déconnexion':'Connexion';
+  $('#demoToggle').textContent=DEMO?'Kite demonstrasyon':'Mode démonstrasyon';
+  $('#demoToggle').style.display=DEMO?'':'none';
+  $('#demoRole').style.display=DEMO?'':'none';
+  if(DEMO&&u)$('#demoRole').value=u.role;
+  if(!u){
+    stopLive();var gn=['Akèy','Panier'];if(gn.indexOf(V)<0&&V!='Konekte')V='Akèy';
+    $('#who').textContent=DEMO?'Mode local · données enregistrées sur cet appareil':'Mode local';
+    $('#nav').innerHTML=gn.map(function(x){return '<button class="'+(x==V?'on':'')+'" onclick="go(\''+x+'\')">'+viewLabel(x)+'</button>'}).join('');
+    if(V=='Konekte'){if(AM)reg();else login();applyFrench(document.body);return}
+    $('#app').innerHTML=(V=='Panier'?cart:shop)(null)+pageControls();save();applyFrench(document.body);if(BOT_OPEN)renderBot();return
+  }
+  $('#who').textContent=u.name+' · '+roleLabel(u.role)+' · Mode local';
+  var n=NAV[u.role];if(n.indexOf(V)<0)V=n[0];
+  $('#nav').innerHTML=n.map(function(x){return '<button class="'+(x==V?'on':'')+'" onclick="go(\''+x+'\')">'+viewLabel(x)+'</button>'}).join('');
+  var f={Akèy:shop,Panier:cart,Produits:productsAdmin,Stock:stock,Komand:orders,Livrezon:orders,Istorik:hist,Mesaj:msgs,Mwen:prof,'Itilizatè':adm,'Achiv admin':adminArchive}[V];
+  $('#app').innerHTML=f(u)+pageControls();save();applyFrench(document.body);if(BOT_OPEN)renderBot()
+}
+function toggleDemo(){
+  ACTIVE_ORDER_FILTER='all';HISTORY_ORDER_FILTER='all';
+  if(DEMO){
+    save();DEMO=false;PREVIEW_DEMO=false;BOT_LOG=[];BOT_SUPPORT_USER_ID=null;S.support=[];
+    var liveCart=[];try{var live=JSON.parse(localStorage.getItem('ml1')||'{}');liveCart=live.cart||[]}catch(e){}
+    S={users:[],products:[],orders:[],msgs:[],me:null,cart:liveCart};V='Akèy';render();boot();return
+  }
+  save();setupRealtime(null);DEMO=true;BOT_LOG=[];BOT_SUPPORT_USER_ID=null;
+  try{
+    var saved=JSON.parse(localStorage.getItem('ml-demo-v1')||'null'),roles=['kliyan','vande','livre','admin'];
+    var valid=saved&&Array.isArray(saved.users)&&saved.demoVersion===2&&roles.every(function(role){return saved.users.some(function(u){return u.role===role})});
+    S=valid?saved:demoSeed()
+  }catch(e){S=demoSeed()}
+  refreshDemoImages(S);if(!S.cart)S.cart=[];S.demoVersion=2;var demoClient=S.users.find(function(u){return u.role=='kliyan'&&u.active!==false});S.me=demoClient?demoClient.id:null;V='Akèy';AM=false;render()
+}
+function switchDemo(role){
+  if(!DEMO)return;
+  var u=S.users.find(function(x){return x.role==role});if(!u)return;if(u.active===false)return toast('Ce compte de démo est désactivé.');
+  S.me=u.id;ACTIVE_ORDER_FILTER='all';HISTORY_ORDER_FILTER='all';BOT_LOG=[];V={kliyan:'Akèy',vande:'Stock',livre:'Livrezon',admin:'Itilizatè'}[role];render()
+}
+$('#out').onclick=async function(){if(DEMO){S.me=null;V='Akèy';save();render()}else if(S.me){try{var leaving=S.me;var r=await db.auth.signOut();if(r.error)throw r.error;accForget(leaving);V='Akèy';await loadRemote()}catch(e){actionError(e)}}else{V='Konekte';AM=false;render()}};
+
+function login(){if(DEMO){$('#app').innerHTML='<div class="card"><h2>Démo locale</h2><p>Choisissez un rôle dans le menu Démo en haut. Aucun compte Supabase n’est connecté.</p><button class="b" onclick="V=\'Akèy\';render()">Retour à la démo</button></div>';return}$('#app').innerHTML='<div class="card"><h2>Connexion</h2><label>Adresse e-mail</label><input id="lp" type="email" autocomplete="email"><label>Mot de passe</label><input id="lw" type="password" autocomplete="current-password"><p class="er" id="le"></p><button class="b" onclick="doLogin(false)">Se connecter</button><button class="b s" onclick="doLogin(true)">Connexion administrateur</button><button class="b s" onclick="AM=true;ADMIN_LOGIN=false;render()">Créer un compte</button><div class="login-admin-note mu">Les administrateurs utilisent leur compte e-mail habituel. Le rôle administrateur doit être attribué dans Supabase par un responsable.</div></div>';var sa=accList();if(sa.length)$('#app').insertAdjacentHTML('beforeend',accountsCard(sa,null,true))}
+async function doLogin(adminOnly){
+  if(DEMO)return;
+  var email=$('#lp').value.trim(),password=$('#lw').value;
+  if(!email||!password)return $('#le').textContent='Saisissez votre adresse e-mail et votre mot de passe.';
+  try{var r=await db.auth.signInWithPassword({email:email,password:password});if(r.error)throw r.error;V=NX||'Akèy';NX='';await loadRemote();if(adminOnly&&(!me()||me().role!=='admin')){var so=await db.auth.signOut();if(so.error)throw so.error;await loadRemote();go('Konekte');$('#le').textContent='Ce compte n’a pas le rôle administrateur.'}}catch(e){actionError(e,'le')}
+}
+var TERMS_ADDENDUM={
+  fr:[
+    'Si le colis n’est pas reçu dans les 10 jours suivant la commande, le client doit signaler le problème à Banb et fournir les éléments dont il dispose. Banb examinera le signalement, prendra les mesures prévues dans l’application pour contacter le vendeur et aider à rechercher un accord. Banb ne reçoit ni ne rembourse le paiement et ne reprend pas le produit.',
+    'Si aucun accord n’est trouvé pendant les deux mois qui suivent ces 10 jours, seul le client peut engager lui-même une démarche contre le vendeur. Banb peut lui fournir les preuves qu’il détient concernant le paiement et la non-réception du colis, sans garantir l’issue d’une réclamation ou d’une démarche judiciaire.',
+    'Avant de confirmer la réception ou la fin de la commande, le client doit vérifier qu’il a bien reçu le colis et son contenu. Le vendeur et le livreur doivent vérifier que le paiement a bien été reçu avant de le confirmer. Une fois la commande confirmée comme terminée par les personnes concernées, Banb cesse de la suivre et n’accepte plus de réclamation à son sujet dans l’application.'
+  ],
+  ht:[
+    'Si kliyan an pa resevwa pake a nan 10 jou apre li pase kòmand lan, li dwe fè Banb konn sa epi bay prèv li genyen. Banb ap egzamine plent lan, pran mezi aplikasyon an prevwa pou kontakte vandè a epi ede chèche yon antant. Banb pa resevwa ni ranbouse lajan an, epi li pa reprann pwodwi a.',
+    'Si pa gen antant pandan 2 mwa ki kòmanse apre 10 jou sa yo, se kliyan an sèlman ki ka pran demach kont vandè a. Banb ka bay prèv li genyen sou peman an ak lefèt kliyan an pa resevwa pake a, men li pa garanti rezilta plent lan oswa demach legal la.',
+    'Anvan kliyan an konfime li resevwa pake a oswa kòmand lan fini, li dwe verifye li resevwa pake a ak tout sa li te kòmande. Vandè a ak livre a dwe verifye yo resevwa lajan an anvan yo konfime peman an. Lè moun ki konsène yo fin konfime kòmand lan fini, Banb sispann suiv kòmand lan epi li pa aksepte plent sou li ankò nan aplikasyon an.'
+  ]
+};
+function reg(){
+  $('#app').innerHTML='<div class="card"><h2>Inscription</h2><label>Type de compte</label><select id="rr" onchange="regx()"><option value="kliyan">Client</option><option value="vande">Vendeur</option><option value="livre">Livreur</option></select><label>Nom complet</label><input id="rn"><label>Numéro de téléphone</label><input id="rp" type="tel"><label>Adresse e-mail</label><input id="rm" type="email" autocomplete="email"><label>Mot de passe (6 caractères minimum)</label><input id="rw" type="password" autocomplete="new-password"><label>Adresse</label><input id="ra"><div id="rx"></div><div class="card"><details><summary>Conditions d’utilisation</summary><p>En créant un compte, vous vous engagez à fournir des informations exactes, à protéger votre mot de passe et à utiliser Banb Haiti de façon légale et respectueuse.</p><p>Les vendeurs sont responsables de l’exactitude des descriptions, photos, prix, stocks et disponibilités de leurs produits. Les clients et vendeurs conviennent directement des modalités de commande, livraison, retours et remboursements.</p><p>Les paiements sont convenus directement entre le client et le vendeur (MonCash, NatCash ou autre méthode acceptée). Banb Haiti ne reçoit ni ne traite ces paiements. Ne payez qu’après avoir vérifié la commande et les coordonnées du vendeur.</p><p>Les photos, messages et informations transmis doivent concerner l’utilisation du service. La fraude, les contenus illégaux et les abus peuvent entraîner la suspension du compte après examen par l’administration.</p></details><details><summary>Politique de confidentialité</summary><p>Banb Haiti utilise les informations de compte (nom, téléphone, e-mail et adresse) pour créer et sécuriser votre compte, gérer les commandes, la livraison et l’assistance. Les vendeurs et livreurs peuvent recevoir les coordonnées nécessaires à une commande qui les concerne.</p><p>Pour les comptes vendeur et livreur, le formulaire demande aussi le nom d’entreprise (si applicable), une pièce d’identité et une photo afin de permettre l’examen du compte par l’administration. Les photos envoyées dans une conversation sont associées à la commande concernée.</p><p>La position GPS est facultative : elle n’est enregistrée que si vous demandez l’actualisation de votre position. Elle peut être montrée aux participants concernés par une commande afin de faciliter la livraison.</p><p>Les données sont hébergées par Supabase et utilisées pour fournir, protéger et améliorer le fonctionnement du service. Banb Haiti ne vend pas vos informations personnelles. Vous pouvez demander leur correction ou leur suppression via l’assistance dans l’application; certaines informations peuvent devoir être conservées pour gérer une commande ou respecter une obligation applicable.</p><p>La date et la version de votre acceptation sont enregistrées avec les informations d’inscription. Cette page peut être mise à jour; les changements importants seront indiqués dans l’application.</p></details></div><label><input type="checkbox" id="termsAccepted" style="width:auto"> J’ai lu et j’accepte les Conditions d’utilisation et la Politique de confidentialité.</label><p class="er" id="re"></p><button class="b" onclick="doReg()">Créer mon compte</button><button class="b s" onclick="AM=false;render()">Retour</button></div>'
+  var terms=$('#app').querySelector('details');
+  terms.insertAdjacentHTML('beforeend',TERMS_ADDENDUM.fr.map(function(p){return '<p>'+p+'</p>'}).join(''));
+}
+function regx(){var r=$('#rr').value;$('#rx').innerHTML=r=='kliyan'?'':'<label>'+(r=='vande'?'Nom de l’entreprise':'Nom de l’entreprise (facultatif)')+'</label><input id="xe"><label>Numéro de pièce d’identité ou de passeport</label><input id="xi"><label>Votre photo</label><label class="file-select" for="xf">Choisir votre photo</label><span class="file-name" id="xf-name">Aucun fichier sélectionné</span><input id="xf" class="file-input" onchange="fileName(\'xf\')" type="file" accept="image/*"><p class="mu">L’administration validera votre compte avant son activation.</p>'}
+async function doReg(){
+  if(DEMO)return;
+  var r=$('#rr').value,e=$('#re'),name=$('#rn').value.trim(),phone=$('#rp').value.trim(),email=$('#rm').value.trim(),password=$('#rw').value,addr=$('#ra').value.trim();
+  if(!name||!phone||!email||password.length<6)return e.textContent='Renseignez le nom, le téléphone, l’e-mail et un mot de passe de 6 caractères minimum.';
+  if(!$('#termsAccepted').checked)return e.textContent='Veuillez accepter les Conditions d’utilisation et la Politique de confidentialité.';
+  var meta={role:dbRole(r),name:name,phone:phone,email:email,addr:addr,terms_version:'2026-12-10',terms_accepted_at:new Date().toISOString()};
+  if(r!='kliyan'){
+    meta.biz=$('#xe').value.trim();meta.id_number=$('#xi').value.trim();
+    if(!meta.id_number)return e.textContent='Le numéro de pièce d’identité est requis.';
+    var f=$('#xf').files[0];if(!f)return e.textContent='Ajoutez une photo.';
+    try{img(f,async function(d){meta.photo=d;await createAccount(email,password,meta,e)})}catch(x){actionError(x,'re')}
+    return
+  }
+  await createAccount(email,password,meta,e)
+}
+async function createAccount(email,password,meta,e){
+  try{
+    var r=await db.auth.signUp({email:email,password:password,options:{data:meta,emailRedirectTo:window.location.origin}});if(r.error)throw r.error;
+    if(r.data.session){
+      var signOut=await db.auth.signOut();if(signOut.error)throw signOut.error;
+      return e.textContent='La vérification de l’adresse e-mail n’est pas activée dans Supabase. Activez la confirmation des e-mails avant d’autoriser les inscriptions.';
+    }
+    if(!r.data.user)throw new Error('Supabase n’a pas confirmé la création du compte.');
+    PENDING_EMAIL=email;showSignupConfirmation()
+  }catch(x){actionError(x,'re')}
+}
+function showSignupConfirmation(message){
+  $('#app').innerHTML='<div class="card"><h2>Vérifiez votre adresse e-mail</h2><p>Un lien de confirmation a été envoyé à <b>'+esc(PENDING_EMAIL)+'</b>. Ouvrez votre boîte e-mail et cliquez sur ce lien pour activer votre compte.</p><p class="mu">Après avoir cliqué sur le lien, revenez ici et confirmez pour continuer.</p><p class="er" id="signup-confirm-error">'+esc(message||'')+'</p><button class="b" onclick="completeSignupConfirmation()">J’ai confirmé mon adresse e-mail</button><button class="b s" onclick="resendSignupConfirmation()">Renvoyer l’e-mail</button><button class="b s" onclick="PENDING_EMAIL=\'\';AM=false;render()">Retour à la connexion</button></div>'
+}
+async function completeSignupConfirmation(){
+  var error=$('#signup-confirm-error');
+  try{
+    var r=await db.auth.getSession();if(r.error)throw r.error;
+    if(!r.data.session)return error.textContent='Cliquez d’abord sur le lien reçu par e-mail, puis revenez ici.';
+    PENDING_EMAIL='';V=NX||'Akèy';NX='';
+    await loadRemote()
+  }catch(e){actionError(e,'signup-confirm-error')}
+}
+async function resendSignupConfirmation(){
+  var error=$('#signup-confirm-error');
+  try{
+    var r=await db.auth.resend({type:'signup',email:PENDING_EMAIL,options:{emailRedirectTo:window.location.origin}});if(r.error)throw r.error;
+    error.textContent='Un nouvel e-mail de confirmation a été envoyé. Vérifiez aussi vos courriers indésirables.'
+  }catch(e){error.textContent='Impossible de renvoyer l’e-mail pour le moment. Réessayez plus tard.';console.error(e)}
+}
+
+function shop(u){
+  var l=S.products.filter(function(p){return p.q>0&&U(p.vid).ok});
+  return '<h2>Pwodwi disponib</h2>'+(l.length?'<div class="grid">'+l.map(function(p){return '<div class="card">'+(p.img?'<img class="p" src="'+esc(p.img)+'">':'')+'<h3>'+esc(p.name)+'</h3><div><b>'+money(p.price)+'</b> <span class="mu">· '+p.q+' disponib</span></div><p class="mu">'+esc(p.desc)+'</p><p class="mu">Vande: '+esc(U(p.vid).biz||U(p.vid).name)+'</p><div class="row"><input id="q'+p.id+'" type="number" min="1" max="'+p.q+'" value="1" style="width:70px"><button class="b" onclick="order(\''+p.id+'\')">Kòmande</button></div></div>'}).join('')+'</div>':'<p class="mu">Pa gen pwodwi pou kounye a.</p>')}
+function order(pid){var p=S.products.find(function(x){return x.id==pid}),q=parseInt($('#q'+pid).value)||1;if(q<1||q>p.q)return;S.cart=[{pid:pid,qty:q}];save();go('Panier')}
+
+function stock(u){
+  var l=S.products.filter(function(p){return p.vid==u.id});
+  return (u.ok?'':'<div class="card er">Votre compte attend la validation de l’administration.</div>')+'<div class="card"><h2>Ajouter un produit</h2><label>Nom</label><input id="pn"><label>Prix (gourdes)</label><input id="pp" type="number"><label>Quantité</label><input id="pq" type="number"><label>Catégorie</label><select id="pc">'+CATS.map(function(c){return '<option>'+c+'</option>'}).join('')+'</select><label>Description</label><textarea id="pd" rows="2"></textarea><label>Tailles proposées</label><div class="row"><select id="sizePreset"><option value="">Taille standard…</option>'+['XS','S','M','L','XL','XXL','OS'].map(function(s){return '<option>'+s+'</option>'}).join('')+'</select><button class="b s" onclick="addPresetSize()">Ajouter</button></div><input id="ps" placeholder="Ou saisissez vos tailles personnalisées, séparées par des virgules"><label>Photo obligatoire</label><label class="file-select" for="pf">Choisir la photo du produit</label><span class="file-name" id="pf-name">Aucun fichier sélectionné</span><input id="pf" class="file-input" onchange="fileName(\'pf\')" type="file" accept="image/*"><p class="er" id="pe"></p><button class="b" onclick="addP()">Enregistrer</button></div><h2>Mon stock</h2>'+(l.map(function(p){return '<div class="card"><div class="row">'+(p.img?'<img src="'+esc(p.img)+'" style="width:64px;height:64px;object-fit:cover;border-radius:8px">':'')+'<div style="flex:1"><h3>'+esc(p.name)+'</h3><span class="mu">'+money(p.price)+' · '+p.q+' en stock'+(p.sizes.length?' · Tailles : '+esc(p.sizes.join(', ')):'')+'</span></div></div><button class="b s" onclick="det(\''+p.id+'\')">Détails</button><button class="b s" onclick="adj(\''+p.id+'\',1)">+1</button><button class="b s" onclick="adj(\''+p.id+'\',-1)">-1</button><button class="b d" onclick="delP(\''+p.id+'\')">Supprimer</button></div>'}).join('')||'<p class="mu">Aucun produit pour le moment.</p>')}
+function addPresetSize(){var select=$('#sizePreset'),field=$('#ps');if(!select.value)return;var sizes=field.value.split(',').map(function(x){return x.trim()}).filter(Boolean);if(sizes.indexOf(select.value)<0)sizes.push(select.value);field.value=sizes.join(', ');select.value=''}
+function addP(){
+  var f=$('#pf').files[0],n=$('#pn').value.trim(),pr=+$('#pp').value,q=parseInt($('#pq').value),sizes=$('#ps').value.split(',').map(function(x){return x.trim()}).filter(Boolean).filter(function(x,i,a){return a.indexOf(x)==i});
+  if(!n||!pr||!(q>=0)||!f)return $('#pe').textContent='Remplissez tous les champs et ajoutez une photo.';
+  img(f,async function(d){
+    if(DEMO){var demoUser=me();S.products.push({id:'DP'+uid(),vid:S.me,vendor_name:demoUser.biz||demoUser.name,name:n,price:pr,q:q,desc:$('#pd').value.trim(),cat:$('#pc').value,img:d,sizes:sizes});render();return}
+    var image;
+    try{image=await uploadProductPhoto(d)}catch(e){actionError(e,'pe');return}
+    var u=me(),r=await db.from('products').insert({vendor_id:S.me,vendor_name:u.biz||u.name,name:n,price:pr,qty:q,descr:$('#pd').value.trim(),cat:$('#pc').value,img:image.url,sizes:sizes}).select().single();
+    if(r.error){var cleanup=await db.storage.from('product-images').remove([image.path]);if(cleanup.error)console.error(cleanup.error);actionError(r.error,'pe');return}
+    try{await loadRemote()}catch(e){actionError(e,'pe')}
+  })
+}
+async function adj(id,d){var p=S.products.find(function(x){return x.id==id});if(DEMO){p.q=Math.max(0,p.q+d);render();return}try{var r=await db.from('products').update({qty:Math.max(0,p.q+d)}).eq('id',id);if(r.error)throw r.error;await loadRemote()}catch(e){actionError(e)}}
+async function delP(id){var p=S.products.find(function(x){return x.id==id});if(DEMO){S.products=S.products.filter(function(x){return x.id!=id});render();return}try{var r=await db.from('products').delete().eq('id',id);if(r.error)throw r.error;await loadRemote();var marker='/storage/v1/object/public/product-images/',at=p&&p.img?p.img.indexOf(marker):-1;if(at>=0){var path=decodeURIComponent(p.img.slice(at+marker.length)),removed=await db.storage.from('product-images').remove([path]);if(removed.error)throw removed.error}}catch(e){actionError(e)}}
+
+async function setSt(id,st,txt,lid){if(DEMO){var o=S.orders.find(function(x){return x.id==id});o.st=st;if(lid)o.lid=lid;S.msgs.push({id:uid(),oid:id,from:'sistèm',txt:txt,t:Date.now(),sys:true});render();return}try{var r=await db.rpc('update_order_status',{target_order_id:id,new_status:st,target_courier_id:lid||null});if(r.error)throw r.error;await loadRemote()}catch(e){actionError(e)}}
+function pay(id){setSt(id,'peye_kliyan','Le client indique avoir envoyé le paiement. Le vendeur doit le vérifier.')}
+function assign(id){var s=$('#l'+id).value;if(!s)return;var l=U(s);setSt(id,'livrezon','Commande assignée au livreur '+l.name+' ('+l.phone+').',s)}
+function self(id){setSt(id,'livrezon','Le vendeur assure lui-même la livraison.',S.me)}
+function done(id){setSt(id,'livre','Commande livrée.')}
+async function chat(id){
+  var input=$('#m'+id),file=$('#mf'+id).files[0],text=input.value.trim(),errorId='me'+id;
+  if(!text&&!file)return toast('Écrivez un message ou ajoutez une photo.');
+  if(file&&(!/^image\/(jpeg|png|webp)$/.test(file.type)||file.size>50*1024*1024))return actionError(new Error('Choisissez une image JPEG, PNG ou WebP (50 Mo maximum avant réduction automatique).'),errorId);
+  if(DEMO){
+    if(file){img(file,function(photo){S.msgs.push({id:uid(),oid:id,from:S.me,txt:text,t:Date.now(),photo_data:photo});render()});return}
+    S.msgs.push({id:uid(),oid:id,from:S.me,txt:text,t:Date.now()});render();return
+  }
+  var photoPath=null;
+  try{
+    if(file){var blob=null,mime='image/jpeg',ext='jpg';try{blob=await shrinkImage(file,1600,0.8)}catch(x){console.warn('Réduction impossible, envoi de l’original',x);blob=file;mime=file.type;ext=file.type==='image/png'?'png':file.type==='image/webp'?'webp':'jpg'}photoPath=S.me+'/'+id+'/'+Date.now()+'-'+uid()+'.'+ext;var uploaded=await db.storage.from('message-photos').upload(photoPath,blob,{contentType:mime,upsert:false});if(uploaded.error)throw uploaded.error}
+    var message={order_id:id,sender_id:S.me,body:text||'Photo jointe'};if(photoPath)message.photo_path=photoPath;
+    var result=await db.from('messages').insert(message);if(result.error){if(photoPath){var cleanup=await db.storage.from('message-photos').remove([photoPath]);if(cleanup.error)console.error(cleanup.error)}throw result.error}
+    await loadRemote()
+  }catch(e){actionError(e,errorId)}
+}
+function thread(o,u){
+  var m=S.msgs.filter(function(x){return x.oid==o.id&&!x.archivedAt}).sort(function(a,b){return a.t-b.t});
+  return '<div>'+m.map(function(x){var n=x.from=='sistèm'?'Système':U(x.from).name;return '<div class="msg"><b>'+esc(n)+':</b> <span class="msg-text">'+esc(x.txt||'')+'</span> <span class="mu">'+new Date(x.t).toLocaleString('fr-FR')+'</span>'+(x.photo_url||x.photo_data?'<a href="'+esc(x.photo_url||x.photo_data)+'" target="_blank" rel="noopener"><img src="'+esc(x.photo_url||x.photo_data)+'" alt="Photo jointe au message"></a>':(x.photo_path?'<br><span class="mu">Photo indisponible pour le moment. Actualisez la page.</span>':''))+(u.role=='admin'?'<br><button class="b s" onclick="archiveMessage(\''+x.id+'\')">Archiver ce message</button>':'')+'</div>'}).join('')+'</div>'+(u.role=='admin'?'':'<div class="msg-compose"><textarea id="m'+o.id+'" placeholder="Écrire un message" rows="1"></textarea><button class="b" onclick="chat(\''+o.id+'\')">Envoyer</button><div class="msg-tools">'+filePicker('mf'+o.id,'Ajouter une photo','image/jpeg,image/png,image/webp')+'<span class="mu">JPEG, PNG ou WebP · réduite automatiquement</span></div><p class="er" id="me'+o.id+'"></p></div>')
+}
+function oc(o,u){
+  var v=U(o.vid),c=U(o.cid),l=o.lid?U(o.lid):null,s=ST[o.st],a='';
+  if(u.role=='vande'){
+    if(o.st=='nouvo')a='<button class="b" onclick="setSt(\''+o.id+'\',\'valide\',\'Commande validée. Le client peut procéder au paiement convenu.\')">Valider la commande</button><button class="b d" onclick="setSt(\''+o.id+'\',\'anile\',\'Commande annulée par le vendeur.\')">Annuler</button>';
+    if(o.st=='peye_kliyan')a='<button class="b" onclick="setSt(\''+o.id+'\',\'peye\',\'Paiement confirmé par le vendeur.\')">Confirmer le paiement</button>';
+    if(o.st=='peye')a='<select id="l'+o.id+'"><option value="">Choisir un livreur</option>'+S.users.filter(function(x){return x.role=='livre'&&x.ok}).map(function(x){return '<option value="'+x.id+'">'+esc(x.name)+' · '+esc(x.phone)+'</option>'}).join('')+'</select><button class="b" onclick="assign(\''+o.id+'\')">Assigner au livreur</button><button class="b s" onclick="self(\''+o.id+'\')">Je livre moi-même</button>';
+  }
+  if(u.role=='kliyan'&&o.st=='valide')a='<p>Envoyez <b>'+money(o.total)+'</b> au vendeur via '+esc(o.paymentMethod||'MonCash')+' : <a href="tel:'+esc(v.phone)+'"><b>'+esc(v.phone)+'</b></a></p><button class="b" onclick="pay(\''+o.id+'\')">J’ai payé</button>';
+  if(u.role=='livre'&&o.st=='livrezon')a='<button class="b" onclick="done(\''+o.id+'\')">Livraison effectuée</button>';
+  if(u.role=='kliyan'&&o.st=='nouvo')a+='<button class="b s" onclick="editOrder(\''+o.id+'\')">Modifier la commande</button>';
+  return '<div class="card"><div class="row" style="justify-content:space-between"><h3>'+esc(o.code||o.id)+'</h3><span class="tag '+s[1]+'">'+s[0]+'</span></div><p>'+its(o)+' = <b>'+money(o.total)+'</b></p><p class="mu">Paiement choisi : '+esc(o.paymentMethod||'MonCash')+' (à confirmer avec le vendeur)</p><p class="mu">Vendeur : '+esc(v.biz||v.name)+' · <a href="tel:'+esc(v.phone)+'">'+esc(v.phone)+'</a>'+loc(v)+'<br>Client : '+esc(c.name)+' · <a href="tel:'+esc(c.phone)+'">'+esc(c.phone)+'</a>'+loc(c)+(c.addr?'<br>Adresse : '+esc(c.addr):'')+(l?'<br>Livreur : '+esc(l.name)+' · <a href="tel:'+esc(l.phone)+'">'+esc(l.phone)+'</a>'+loc(l):'')+'</p><button class="b s" onclick="orderDetail(\''+o.id+'\')">Détails / reçu</button>'+a+(u.role=='admin'?'<button class="b d" onclick="archiveOrder(\''+o.id+'\')">Achive kòmand</button>':'')+'<details><summary>Messages et justificatifs</summary>'+thread(o,u)+'</details></div>'
+}
+function orderDetail(id){
+  var o=S.orders.find(function(x){return x.id==id});if(!o)return;
+  if($('#ov'))$('#ov').remove();
+  var d=document.createElement('div');d.className='ov';d.id='ov';
+  var rows=(o.items||[]).map(function(i){var p=S.products.find(function(x){return x.id==i.pid}),image=i.img||(p&&p.img)||'';return '<div class="card ci">'+(image?'<img src="'+esc(image)+'" alt="'+esc(i.name)+'">':'')+'<div style="flex:1"><b>'+esc(i.name)+'</b><div class="mu">'+(i.size?'Taille : '+esc(i.size)+' · ':'')+i.qty+' × '+money(i.price)+'</div></div><b>'+money(i.price*i.qty)+'</b></div>'}).join('');
+  d.innerHTML='<div class="bx"><div><button class="b s" onclick="document.getElementById(\'ov\').remove()">Fermer</button><h2>Commande '+esc(o.code||o.id)+'</h2><p class="mu">Statut : '+esc((ST[o.st]||[''])[0])+' · Paiement : '+esc(o.paymentMethod||'MonCash')+'</p>'+rows+'<h3>Total : '+money(o.total)+'</h3></div></div>';
+  d.onclick=function(e){if(e.target===d)d.remove()};document.body.appendChild(d)
+}
+function editOrder(id){
+  var o=S.orders.find(function(x){return x.id==id});if(!o||o.st!='nouvo'||o.cid!=S.me)return toast('Seules les commandes non validées peuvent être modifiées.');
+  EDIT_ORDER_ID=id;EDIT_CART=(o.items||[]).map(function(i){return{pid:i.pid,qty:i.qty,size:i.size||''}});renderOrderEditor()
+}
+function editAvailable(pid){
+  var p=S.products.find(function(x){return x.id==pid}),old=S.orders.find(function(x){return x.id==EDIT_ORDER_ID});
+  return p?p.q+(old.items||[]).filter(function(i){return i.pid==pid}).reduce(function(n,i){return n+i.qty},0):0
+}
+function renderOrderEditor(){
+  var o=S.orders.find(function(x){return x.id==EDIT_ORDER_ID});if(!o)return;
+  if($('#order-editor'))$('#order-editor').remove();
+  var d=document.createElement('div');d.className='ov';d.id='order-editor';
+  var rows=EDIT_CART.map(function(c,i){var p=S.products.find(function(x){return x.id==c.pid});if(!p)return '';return '<div class="card"><div class="row"><img src="'+esc(p.img)+'" alt="" style="width:60px;height:60px;object-fit:cover;border-radius:8px"><div style="flex:1"><b>'+esc(p.name)+'</b><div class="mu">'+money(p.price)+'</div></div><button class="b s" onclick="editQty('+i+',-1)">−</button><b>'+c.qty+'</b><button class="b s" onclick="editQty('+i+',1)">+</button><button class="b d" onclick="editRemove('+i+')">×</button></div>'+(p.sizes.length?'<label>Taille</label><select onchange="EDIT_CART['+i+'].size=this.value">'+p.sizes.map(function(s){return '<option '+(s==c.size?'selected':'')+' value="'+esc(s)+'">'+esc(s)+'</option>'}).join('')+'</select>':'')+'</div>'}).join('');
+  var choices=S.products.filter(function(p){return p.vid==o.vid&&p.q>0}).map(function(p){return '<option value="'+p.id+'">'+esc(p.name)+' · '+money(p.price)+'</option>'}).join('');
+  var estimate=EDIT_CART.reduce(function(total,c){var p=S.products.find(function(x){return x.id==c.pid});return total+(p?p.price*c.qty:0)},0);
+  d.innerHTML='<div class="bx"><div><button class="b s" onclick="closeOrderEditor()">Fermer</button><h2>Modifier la commande '+esc(o.code||o.id)+'</h2><p class="mu">Vous pouvez modifier cette commande avant sa validation par le vendeur.</p>'+rows+'<label>Ajouter un produit du même vendeur</label><select id="edit-product" onchange="editAddProduct(this.value);this.value=\'\'"><option value="">Choisir un produit</option>'+choices+'</select><h3>Total estimé : '+money(estimate)+'</h3><p class="er" id="edit-error"></p><button class="b" onclick="saveOrderEdit()">Enregistrer les modifications</button></div></div>';
+  d.onclick=function(e){if(e.target===d)closeOrderEditor()};document.body.appendChild(d)
+}
+function editQty(i,delta){var c=EDIT_CART[i],limit=editAvailable(c.pid);if(c.qty+delta<1){editRemove(i);return}if(c.qty+delta>limit)return toast('Stock limité : '+limit);c.qty+=delta;renderOrderEditor()}
+function editRemove(i){EDIT_CART.splice(i,1);renderOrderEditor()}
+function editAddProduct(pid){if(!pid)return;var o=S.orders.find(function(x){return x.id==EDIT_ORDER_ID}),p=S.products.find(function(x){return x.id==pid});if(!o||!p||p.vid!=o.vid)return;var c=EDIT_CART.find(function(x){return x.pid==pid&&(x.size||'')==(p.sizes[0]||'')}),total=EDIT_CART.filter(function(x){return x.pid==pid}).reduce(function(n,x){return n+x.qty},0);if(total+1>editAvailable(pid))return toast('Stock insuffisant.');if(c)c.qty++;else EDIT_CART.push({pid:pid,qty:1,size:p.sizes[0]||''});renderOrderEditor()}
+function closeOrderEditor(){EDIT_ORDER_ID=null;EDIT_CART=[];if($('#order-editor'))$('#order-editor').remove()}
+async function saveOrderEdit(){
+  var o=S.orders.find(function(x){return x.id==EDIT_ORDER_ID}),error=$('#edit-error');if(!o||o.st!='nouvo'||o.cid!=S.me)return actionError(new Error('Cette commande ne peut plus être modifiée.'),'edit-error');
+  if(!EDIT_CART.length)return error.textContent='La commande doit contenir au moins un produit.';
+  var quantities={};EDIT_CART.forEach(function(c){quantities[c.pid]=(quantities[c.pid]||0)+c.qty});
+  for(var pid in quantities)if(quantities[pid]>editAvailable(pid))return error.textContent='Stock insuffisant pour '+(S.products.find(function(p){return p.id==pid})||{name:'ce produit'}).name+'.';
+  if(DEMO){
+    (o.items||[]).forEach(function(i){var p=S.products.find(function(x){return x.id==i.pid});if(p)p.q+=i.qty});
+    o.items=EDIT_CART.map(function(c){var p=S.products.find(function(x){return x.id==c.pid});p.q-=c.qty;return{pid:p.id,name:p.name,price:p.price,qty:c.qty,size:c.size,img:p.img}});
+    o.total=o.items.reduce(function(n,i){return n+i.price*i.qty},0);closeOrderEditor();render();return
+  }
+  try{var r=await db.rpc('update_order_items',{order_id:o.id,cart:EDIT_CART.map(function(c){return{pid:c.pid,qty:c.qty,size:c.size||null}})});if(r.error)throw r.error;closeOrderEditor();await loadRemote();toast('Commande modifiée.')}catch(e){actionError(e,'edit-error')}
+}
+function ago(ts){if(!ts)return '';var m=Math.round((Date.now()-new Date(ts).getTime())/60000);return m<1?'à l’instant':m<60?'il y a '+m+' min':m<1440?'il y a '+Math.round(m/60)+' h':'il y a '+Math.round(m/1440)+' j'}
+function loc(x){return x.pos?' · <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat='+x.pos.lat+'&mlon='+x.pos.lng+'#map=17/'+x.pos.lat+'/'+x.pos.lng+'">GPS</a> · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+x.pos.lat+','+x.pos.lng+'">Itinéraire</a>'+(x.posAt?' <span class="mu">('+ago(x.posAt)+(x.acc?' · ±'+Math.round(x.acc)+' m':'')+')</span>':''):''}
+function mine(u){return S.orders.filter(function(o){return !o.archivedAt&&(u.role=='admin'||o.cid==u.id||o.vid==u.id||o.lid==u.id)}).sort(function(a,b){return b.t-a.t})}
+function setOrderFilter(group,id){if(group=='history')HISTORY_ORDER_FILTER=id;else ACTIVE_ORDER_FILTER=id;render()}
+var ORDER_Q='';
+function normTxt(t){return String(t||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function orderMatches(o){
+  if(!ORDER_Q)return true;
+  var q=normTxt(ORDER_Q),isNum=/^[\d\s+().-]+$/.test(ORDER_Q),qd=ORDER_Q.replace(/\D/g,''),c=U(o.cid),v=U(o.vid),u=me(),hay=normTxt([c.name,c.phone,c.email,c.addr,v.name,v.biz,o.code,its(o)].join(' ')),digits=String((u&&u.role=='kliyan'?v.phone:c.phone)||'').replace(/\D/g,'');
+  return hay.indexOf(q)>=0||(isNum&&qd.length>=4&&digits.indexOf(qd)>=0)
+}
+function setOrderQ(){var el=$('#oq');ORDER_Q=el?el.value.trim():'';render()}
+function orderSearch(u){
+  var who=u.role=='kliyan'?'Rechercher une commande (vendeur, produit, code)…':'Rechercher un client (nom, téléphone, code de commande)…';
+  return '<div class="row" style="margin-bottom:10px"><input id="oq" value="'+esc(ORDER_Q)+'" placeholder="'+who+'" onkeydown="if(event.key===\'Enter\'){setOrderQ()}"><button class="b" onclick="setOrderQ()">'+(u.role=='kliyan'?'Rechercher':'Rechercher un client')+'</button>'+(ORDER_Q?'<button class="b s" onclick="ORDER_Q=\'\';render()">Effacer</button>':'')+'</div>'
+}
+function orderTabs(list,group,u){
+  list=list.filter(orderMatches);
+  var defs=group=='history'?
+    [{id:'all',label:'Toutes'},{id:'livre',label:'Livrées'},{id:'anile',label:'Annulées'}]:
+    [{id:'all',label:'Toutes'},{id:'nouvo',label:'Nouvelles'},{id:'valide',label:'Validées · à payer'},{id:'peye_kliyan',label:'Paiement signalé'},{id:'peye',label:'Paiement confirmé'},{id:'livrezon',label:'En livraison'}];
+  var selected=group=='history'?HISTORY_ORDER_FILTER:ACTIVE_ORDER_FILTER;
+  if(!defs.some(function(x){return x.id==selected}))selected='all';
+  var visible=selected=='all'?list:list.filter(function(o){return o.st==selected});
+  var tabs='<div class="chips order-filter-tabs" role="tablist" aria-label="Filtrer les commandes">'+defs.map(function(x){
+    var count=x.id=='all'?list.length:list.filter(function(o){return o.st==x.id}).length;
+    return '<button type="button" class="'+(selected==x.id?'on':'')+'" role="tab" aria-selected="'+(selected==x.id)+'" onclick="setOrderFilter(\''+group+'\',\''+x.id+'\')">'+x.label+' <span>('+count+')</span></button>'
+  }).join('')+'</div>';
+  return orderSearch(u)+tabs+'<div class="order-list">'+(visible.map(function(o){return oc(o,u)}).join('')||'<p class="mu">Aucune commande dans cette catégorie.</p>')+'</div>'
+}
+function orders(u){var l=mine(u).filter(function(o){return o.st!='livre'&&o.st!='anile'});return '<h2>'+(u.role=='livre'?'Mes livraisons':'Commandes en cours')+'</h2>'+orderTabs(l,'active',u)}
+function hist(u){var l=mine(u).filter(function(o){return o.st=='livre'||o.st=='anile'});return '<h2>Historique</h2>'+orderTabs(l,'history',u)}
+function msgs(u){
+  var conversations=mine(u).map(function(o){var messages=S.msgs.filter(function(m){return m.oid==o.id&&!m.archivedAt}).sort(function(a,b){return a.t-b.t});return{order:o,messages:messages}}).filter(function(c){return c.messages.length}).sort(function(a,b){return b.messages[b.messages.length-1].t-a.messages[a.messages.length-1].t});
+  return '<h2>'+(u.role=='admin'?'Conversations et suivi':'Messages')+'</h2>'+(conversations.map(function(c){
+    var o=c.order,last=c.messages[c.messages.length-1],participant=u.role=='kliyan'?U(o.vid).name:u.role=='vande'?U(o.cid).name:U(o.cid).name+' · '+U(o.vid).name;
+    return '<details class="conversation"><summary><div class="conversation-head"><strong>Commande '+esc(o.code||o.id)+'</strong><span class="tag">'+c.messages.length+' message(s)</span></div><b>'+esc(participant)+'</b><span class="conversation-preview msg-text">'+esc(last.txt||'Photo jointe')+'</span><span class="mu">'+new Date(last.t).toLocaleString('fr-FR')+'</span></summary><div class="conversation-content"><button class="b s" onclick="orderDetail(\''+o.id+'\')">Détails de la commande</button>'+thread(o,u)+'</div></details>'
+  }).join('')||'<p class="mu">Aucune conversation pour le moment.</p>')
+}
+function archiveExpiry(ts){
+  var remaining=ts+14*24*60*60*1000-Date.now();
+  return remaining>0?'Suppression définitive dans '+Math.ceil(remaining/(24*60*60*1000))+' jours':'Suppression définitive lors du prochain nettoyage'
+}
+async function archiveOrder(id){
+  var order=S.orders.find(function(x){return x.id==id});if(!order)return;
+  if(!confirm('Archiver cette commande et sa conversation pendant 14 jours ? Elles seront ensuite supprimées définitivement.'))return;
+  if(DEMO){order.archivedAt=Date.now();render();return}
+  try{var r=await db.rpc('admin_archive_order',{target_order_id:id});if(r.error)throw r.error;await loadRemote();toast('La commande a été archivée.')}catch(e){actionError(e)}
+}
+async function archiveMessage(id){
+  var message=S.msgs.find(function(x){return x.id==id});if(!message)return;
+  if(!confirm('Archiver ce message pendant 14 jours ? Le message et sa photo seront ensuite supprimés définitivement.'))return;
+  if(DEMO){message.archivedAt=Date.now();render();return}
+  try{var r=await db.rpc('admin_archive_message',{target_message_id:id});if(r.error)throw r.error;await loadRemote();toast('Le message a été archivé.')}catch(e){actionError(e)}
+}
+async function archiveSupportMessage(id){
+  var message=(S.support||[]).find(function(x){return x.id==id});if(!message)return;
+  if(!confirm('Archiver ce message pendant 14 jours ? Il sera ensuite supprimé définitivement.'))return;
+  if(DEMO){message.archivedAt=Date.now();renderBot();return}
+  try{var r=await db.rpc('admin_archive_support_message',{target_message_id:id});if(r.error)throw r.error;await loadSupport();toast('Le message a été archivé.')}catch(e){actionError(e)}
+}
+async function restoreArchiveItem(kind,id){
+  var calls={
+    order:['admin_restore_order','target_order_id'],
+    message:['admin_restore_message','target_message_id'],
+    support:['admin_restore_support_message','target_message_id']
+  },call=calls[kind];
+  if(!call)return;
+  if(DEMO){
+    var list=kind=='order'?S.orders:kind=='message'?S.msgs:S.support,entry=list.find(function(x){return x.id==id});
+    if(entry){entry.archivedAt=null;render()}
+    return
+  }
+  try{var args={};args[call[1]]=id;var r=await db.rpc(call[0],args);if(r.error)throw r.error;if(kind=='support')await loadSupport();else await loadRemote();toast('L’élément a été restauré.')}catch(e){actionError(e)}
+}
+function adminArchive(u){
+  if(u.role!='admin')return '<p class="er">Cette rubrique est réservée à l’administration.</p>';
+  var ordersList=S.orders.filter(function(x){return x.archivedAt}),messagesList=S.msgs.filter(function(x){return x.archivedAt}),supportList=(S.support||[]).filter(function(x){return x.archivedAt});
+  var orderCards=ordersList.map(function(o){
+    var messageCount=S.msgs.filter(function(m){return m.oid==o.id&&!m.archivedAt}).length;
+    return '<div class="card"><h3>Commande '+esc(o.code||o.id)+'</h3><p class="mu">'+its(o)+' · '+money(o.total)+'<br>'+messageCount+' message(s) associé(s) · '+archiveExpiry(o.archivedAt)+'</p>'+(o.archivedAt>Date.now()-14*24*60*60*1000?'<button class="b" onclick="restoreArchiveItem(\'order\',\''+o.id+'\')">Restaurer la commande</button>':'')+'<details><summary>Afficher la conversation</summary>'+thread(o,u)+'</details></div>'
+  }).join('');
+  var messageCards=messagesList.map(function(m){
+    var o=S.orders.find(function(x){return x.id==m.oid}),sender=U(m.from);
+    return '<div class="card"><b>'+esc(sender.name||'Utilisateur')+'</b>'+(o?'<p class="mu">Commande '+esc(o.code||o.id)+'</p>':'')+'<p class="msg-text">'+esc(m.txt||'Photo jointe')+'</p>'+(m.photo_url?'<a href="'+esc(m.photo_url)+'" target="_blank" rel="noopener">Afficher la photo</a>':'')+'<p class="mu">'+new Date(m.t).toLocaleString('fr-FR')+' · '+archiveExpiry(m.archivedAt)+'</p>'+(m.archivedAt>Date.now()-14*24*60*60*1000?'<button class="b" onclick="restoreArchiveItem(\'message\',\''+m.id+'\')">Restaurer le message</button>':'')+'</div>'
+  }).join('');
+  var supportCards=supportList.map(function(m){
+    return '<div class="card"><b>'+esc(U(m.sender_id).name||'Utilisateur')+'</b><p class="msg-text">'+esc(m.body)+'</p><p class="mu">'+new Date(m.t).toLocaleString('fr-FR')+' · '+archiveExpiry(m.archivedAt)+'</p>'+(m.archivedAt>Date.now()-14*24*60*60*1000?'<button class="b" onclick="restoreArchiveItem(\'support\',\''+m.id+'\')">Restaurer le message d’assistance</button>':'')+'</div>'
+  }).join('');
+  return '<h2>Archives administrateur</h2><p class="mu">Les commandes et messages archivés sont conservés ici pendant 14 jours. Ils sont ensuite supprimés définitivement.</p><h3>Commandes</h3>'+(orderCards||'<p class="mu">Aucune commande archivée.</p>')+'<h3>Messages des commandes</h3>'+(messageCards||'<p class="mu">Aucun message de commande archivé.</p>')+'<h3>Messages d’assistance</h3>'+(supportCards||'<p class="mu">Aucun message d’assistance archivé.</p>')
+}
+function prof(u){
+  return '<div class="card"><h2>Mon profil</h2>'+(u.photo?'<img class="avatar" src="'+esc(u.photo)+'" alt="Photo de profil"><br>':'<div class="avatar" style="display:grid;place-items:center">👤</div>')+'<label>Changer ma photo</label>'+filePicker('profilePhoto','Choisir une photo','image/jpeg,image/png,image/webp')+'<p class="er" id="profileError"></p><button class="b s" onclick="saveProfilePhoto()">Enregistrer la photo</button><p><b>'+esc(u.name)+'</b> · '+roleLabel(u.role)+'<br>Téléphone : '+esc(u.phone)+(u.email?'<br>E-mail : '+esc(u.email):'')+(u.biz?'<br>Entreprise : '+esc(u.biz):'')+'<br>Adresse : '+esc(u.addr||'-')+'<br>Compte : '+(u.ok?'Validé':'En attente de validation')+'</p><div class="row"><button class="b d" onclick="deactivateAccount()">Désactiver mon compte</button></div><p class="mu">La désactivation bloque l’accès à Banb, mais ne supprime pas le compte de connexion ni l’historique des commandes.</p></div>'+profTabs(u)
+}
+async function addAccount(){
+  if(DEMO)return toast('La démo ne permet pas de se connecter à un vrai compte.');
+  if(!confirm('Vous allez vous connecter à un autre compte. Le compte actuel reste disponible dans « Mes comptes ».'))return;
+  try{var r=await db.auth.signOut({scope:'local'});if(r.error)throw r.error;AM=false;NX='Akèy';V='Konekte';await loadRemote()}catch(e){actionError(e)}
+}
+async function switchAccount(id){
+  var a=accList().find(function(x){return x.id===id});if(!a)return;
+  try{
+    var r=await db.auth.setSession({access_token:a.access_token,refresh_token:a.refresh_token});
+    if(r.error||!r.data||!r.data.session)throw (r.error||new Error('Session expirée'));
+    if(V=='Konekte')V='Akèy';
+    await loadRemote();toast('Compte changé.')
+  }catch(e){
+    console.error(e);accForget(id);
+    toast('La session de ce compte a expiré. Reconnectez-vous avec son e-mail et son mot de passe.');
+    if(!S.me){V='Konekte';AM=false;render()}else render()
+  }
+}
+function forgetAccount(id){
+  if(id===S.me)return;
+  if(!confirm('Retirer ce compte de la liste de cet appareil ? Vous pourrez vous reconnecter plus tard avec son e-mail et son mot de passe.'))return;
+  accForget(id);render()
+}
+function accountsCard(list,currentId,onLogin){
+  return '<div class="card"><h2>'+(onLogin?'Comptes enregistrés sur cet appareil':'Comptes sur cet appareil')+'</h2>'+list.map(function(a){
+    return '<div class="row" style="justify-content:space-between;margin-bottom:10px"><div><b>'+esc(a.name||a.email)+'</b> <span class="tag">'+roleLabel(a.role)+'</span><br><span class="mu">'+esc(a.email)+'</span></div><div>'+(a.id===currentId?'<span class="tag ok">Actif</span>':'<button class="b" onclick="switchAccount(\''+a.id+'\')">Utiliser</button><button class="b s" onclick="forgetAccount(\''+a.id+'\')">Retirer</button>')+'</div></div>'
+  }).join('')+'</div>'
+}
+function accountsTab(u){
+  if(DEMO)return '<div class="card"><h2>Mes comptes</h2><p class="mu">Le changement de compte n’est pas disponible en mode démonstration. Utilisez le menu « Démo » en haut de la page.</p></div>';
+  var l=accList();
+  return accountsCard(l,S.me,false)+'<div class="card"><button class="b" onclick="addAccount()">Ajouter un compte</button><p class="mu">Choisissez « Ajouter un compte » pour vous connecter avec un autre e-mail (ou créer un compte). Le compte actuel reste dans cette liste : il suffira de toucher « Utiliser » pour y revenir, sans retaper le mot de passe.</p><p class="mu">À n’utiliser que sur votre appareil personnel : toute personne qui ouvre cet appareil peut passer d’un compte à l’autre. Le bouton « Déconnexion » retire le compte actif de la liste.</p></div>'
+}
+async function deactivateAccount(){
+  if(!confirm('Désactiver votre compte Banb ? Vous serez déconnecté. Le compte Supabase et les dossiers de commandes ne seront pas supprimés.'))return;
+  if(DEMO){var u=me();if(!u)return;u.active=false;S.me=null;V='Akèy';render();toast('Compte de démo désactivé sur cet appareil.');return}
+  try{var r=await db.rpc('deactivate_my_account');if(r.error)throw r.error;var gone=S.me;var signedOut=await db.auth.signOut();if(signedOut.error)throw signedOut.error;accForget(gone);await loadRemote();toast('Votre compte est désactivé dans Banb.')}catch(e){actionError(e)}
+}
+async function saveProfilePhoto(){
+  var f=$('#profilePhoto').files[0];if(!f)return actionError(new Error('Choisissez une image à enregistrer.'),'profileError');
+  if(!/^image\/(jpeg|png|webp)$/.test(f.type)||f.size>50*1024*1024)return actionError(new Error('Image JPEG, PNG ou WebP (50 Mo maximum).'),'profileError');
+  img(f,async function(photo){if(DEMO){me().photo=photo;render();return}try{var r=await db.from('profiles').update({photo:photo}).eq('id',S.me);if(r.error)throw r.error;await loadRemote()}catch(e){actionError(e,'profileError')}})
+}
+var GPS_WATCH=null,GPS_LAST=0,PROF_TAB='';
+function setProfTab(t){PROF_TAB=PROF_TAB===t?'':t;render()}
+function profTabs(u){
+  var defs=[['info','Modifier mes informations'],['notif','Notifications WhatsApp / SMS'],['gps','Position GPS'],['accounts','Mes comptes']];
+  return '<div class="card"><div class="chips" style="padding-bottom:0">'+defs.map(function(d){return '<button type="button" class="'+(PROF_TAB===d[0]?'on':'')+'" onclick="setProfTab(\''+d[0]+'\')">'+d[1]+'</button>'}).join('')+'</div></div>'+(PROF_TAB==='info'?profEditCard(u):PROF_TAB==='notif'?notifCard(u):PROF_TAB==='gps'?gpsCard(u):PROF_TAB==='accounts'?accountsTab(u):'')
+}
+function gpText(u){return u.pos?'Dernière position : '+u.pos.lat.toFixed(5)+', '+u.pos.lng.toFixed(5)+loc(u):'Aucune position enregistrée.'}
+function gpsCard(u){return '<div class="card"><h2>Position GPS</h2><p class="mu" id="gp">'+gpText(u)+'</p><button class="b" onclick="gps()">Actualiser ma position</button><button class="b s" onclick="toggleLive()">'+(GPS_WATCH!==null?'Arrêter le partage en direct':'Partager ma position en direct')+'</button>'+(u.pos?'<button class="b s" onclick="clearGps()">Effacer ma position</button>':'')+'<p class="mu">Le partage en direct fonctionne tant que cette page reste ouverte. Votre position n’est partagée qu’avec les participants d’une commande en cours et l’administration. Pour un vendeur, elle sert aussi d’emplacement de la boutique.</p></div>'}
+function gpsError(err){return err&&err.code===1?'Accès au GPS refusé. Autorisez la position dans les réglages du navigateur.':err&&err.code===3?'La recherche de position a pris trop de temps. Sortez à l’air libre et réessayez.':'Position introuvable pour le moment.'}
+async function savePos(c){
+  var u=me(),now=new Date().toISOString(),acc=c.accuracy==null?null:Math.round(c.accuracy);
+  if(DEMO){u.pos={lat:c.latitude,lng:c.longitude};u.acc=acc;u.posAt=now;return}
+  var r=await db.from('profiles').update({lat:c.latitude,lng:c.longitude,pos_accuracy:acc,pos_updated_at:now}).eq('id',S.me);if(r.error)throw r.error;
+  u.pos={lat:c.latitude,lng:c.longitude};u.acc=acc;u.posAt=now
+}
+function gps(){
+  if(!navigator.geolocation)return $('#gp').textContent='Le GPS n’est pas disponible sur cet appareil.';
+  $('#gp').textContent='Recherche de la position…';
+  navigator.geolocation.getCurrentPosition(async function(p){try{await savePos(p.coords);var el=$('#gp');if(el)el.innerHTML=gpText(me());toast('Position enregistrée.')}catch(e){actionError(e,'gp')}},function(err){$('#gp').textContent=gpsError(err)},{enableHighAccuracy:true,timeout:20000,maximumAge:0})
+}
+function stopLive(){if(GPS_WATCH!==null&&navigator.geolocation)navigator.geolocation.clearWatch(GPS_WATCH);GPS_WATCH=null}
+function toggleLive(){
+  if(GPS_WATCH!==null){stopLive();render();return}
+  if(!navigator.geolocation)return toast('Le GPS n’est pas disponible sur cet appareil.');
+  GPS_LAST=0;
+  GPS_WATCH=navigator.geolocation.watchPosition(function(p){
+    var now=Date.now();if(now-GPS_LAST<20000)return;GPS_LAST=now;
+    savePos(p.coords).then(function(){var el=$('#gp');if(el)el.innerHTML=gpText(me())}).catch(function(e){console.error(e)})
+  },function(err){stopLive();toast(gpsError(err));render()},{enableHighAccuracy:true,maximumAge:10000,timeout:30000});
+  toast('Partage en direct activé.');render()
+}
+async function clearGps(){
+  if(!confirm('Effacer votre position enregistrée ?'))return;
+  stopLive();
+  try{if(DEMO){var d=me();d.pos=null;d.acc=null;d.posAt=null;render();return}var r=await db.from('profiles').update({lat:null,lng:null,pos_accuracy:null,pos_updated_at:null}).eq('id',S.me);if(r.error)throw r.error;await loadRemote()}catch(e){actionError(e)}
+}
+function adm(u){
+  var l=S.users.filter(function(x){return x.role!='admin'});
+  return '<h2>Utilisateurs</h2>'+(l.map(function(x){return '<div class="card"><div class="row" style="justify-content:space-between"><h3>'+esc(x.name)+' <span class="tag">'+roleLabel(x.role)+'</span></h3><span class="tag '+(x.ok?'ok':'wa')+'">'+(x.ok?'Validé':'En attente')+'</span></div><p class="mu">'+esc(x.phone)+(x.email?' · '+esc(x.email):'')+(x.biz?'<br>Entreprise : '+esc(x.biz):'')+(x.idn?'<br>Pièce d’identité : '+esc(x.idn):'')+(x.addr?'<br>Adresse : '+esc(x.addr):'')+'</p>'+(x.photo?'<img src="'+esc(x.photo)+'" alt="Photo du compte" style="width:70px;height:70px;border-radius:8px;object-fit:cover"><br>':'')+'<button class="b'+(x.ok?' d':'')+'" onclick="tog(\''+x.id+'\')">'+(x.ok?'Suspendre le compte':'Valider le compte')+'</button></div>'}).join('')||'<p class="mu">Aucun utilisateur.</p>')
+}
+function productsAdmin(){
+  return '<h2>Catalogue des produits</h2><p class="mu">Vue de contrôle des produits publiés. Ouvrez les détails pour vérifier les photos, tailles, prix et vendeur.</p>'+(S.products.map(function(p){return '<div class="card row"><img src="'+esc(p.img)+'" alt="" style="width:76px;height:76px;object-fit:cover;border-radius:10px"><div style="flex:1"><b>'+esc(p.name)+'</b><br><span class="mu">'+money(p.price)+' · '+esc(p.cat)+' · '+p.q+' en stock · '+esc(U(p.vid).biz||U(p.vid).name)+'</span></div><button class="b s" onclick="det(\''+p.id+'\')">Détails</button></div>'}).join('')||'<p class="mu">Aucun produit.</p>')
+}
+async function tog(id){var x=U(id);if(DEMO){x.ok=!x.ok;render();return}try{var r=await db.rpc('admin_set_profile_approved',{target_profile_id:id,new_approved:!x.ok});if(r.error)throw r.error;await loadRemote()}catch(e){actionError(e)}}
+var CATS=['Rad','Soulye','Bote ak bèlte','Manje','Elektwonik','Kay','Lòt'];
+function its(o){return (o.items||[o.item]).map(function(i){return i.qty+' x '+esc(i.name)}).join(', ')}
+var DEMO_IMAGES={
+  DP1:'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80',
+  DP2:'https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=800&q=80',
+  DP3:'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80',
+  DP4:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80'
+};
+function refreshDemoImages(data){
+  (data.users||[]).forEach(function(u){if(u.active===undefined)u.active=true});
+  (data.products||[]).forEach(function(p){var image=DEMO_IMAGES[p.id];if(image&&(!p.img||p.img.indexOf('data:image/svg+xml')===0))p.img=image})
+}
+function demoSeed(){
+  var now=Date.now();
+  var users=[
+    {id:'demo-client',role:'kliyan',name:'Ana Démo',phone:'509-0000-0001',email:'client.demo@example.test',addr:'Pétion-Ville',ok:true,pos:{lat:18.512,lng:-72.286}},
+    {id:'demo-vendor',role:'vande',name:'Marie Joseph',phone:'509-0000-0002',email:'vendor.demo@example.test',biz:'Boutique Marie',addr:'Pétion-Ville',ok:true,pos:{lat:18.514,lng:-72.284}},
+    {id:'demo-vendor-2',role:'vande',name:'Jean Pierre',phone:'509-0000-0003',email:'vendor2.demo@example.test',biz:'Marché Jean',addr:'Delmas',ok:true},
+    {id:'demo-courier',role:'livre',name:'David Pierre',phone:'509-0000-0004',email:'courier.demo@example.test',addr:'Pétion-Ville',ok:true,pos:{lat:18.516,lng:-72.282}},
+    {id:'demo-admin',role:'admin',name:'Administrateur démo',phone:'509-0000-0005',email:'admin.demo@example.test',ok:true}
+  ];
+  var products=[
+    {id:'DP1',vid:'demo-vendor',vendor_name:'Boutique Marie',name:'Robe d’été',price:1800,q:20,desc:'Une robe légère pour tous les jours.',cat:'Rad',img:DEMO_IMAGES.DP1},
+    {id:'DP2',vid:'demo-vendor',vendor_name:'Boutique Marie',name:'Sandales en cuir',price:2500,q:12,desc:'Des sandales confortables et résistantes.',cat:'Soulye',img:DEMO_IMAGES.DP2},
+    {id:'DP3',vid:'demo-vendor',vendor_name:'Boutique Marie',name:'Café haïtien',price:600,q:30,desc:'Café local fraîchement moulu, 450 g.',cat:'Manje',img:DEMO_IMAGES.DP3},
+    {id:'DP4',vid:'demo-vendor-2',vendor_name:'Marché Jean',name:'Sac à main',price:1500,q:8,desc:'Un sac robuste pour tous les jours.',cat:'Rad',img:DEMO_IMAGES.DP4}
+  ];
+  return{
+    users:users,products:products,me:'demo-client',cart:[],support:[],
+    orders:[
+        {id:'DEMO-ORDER-1',code:'DEMO-001',cid:'demo-client',vid:'demo-vendor',items:[{pid:'DP1',name:'Robe d’été',price:1800,qty:1}],total:1800,st:'nouvo',t:now-600000,lid:null},
+        {id:'DEMO-ORDER-2',code:'DEMO-002',cid:'demo-client',vid:'demo-vendor',items:[{pid:'DP2',name:'Sandales en cuir',price:2500,qty:1}],total:2500,st:'peye',t:now-500000,lid:null},
+        {id:'DEMO-ORDER-3',code:'DEMO-003',cid:'demo-client',vid:'demo-vendor',items:[{pid:'DP3',name:'Café haïtien',price:600,qty:2}],total:1200,st:'livrezon',t:now-400000,lid:'demo-courier'},
+        {id:'DEMO-ORDER-4',code:'DEMO-004',cid:'demo-client',vid:'demo-vendor-2',items:[{pid:'DP4',name:'Sac à main',price:1500,qty:1}],total:1500,st:'valide',t:now-300000,lid:null}
+    ],
+    msgs:[
+      {id:'DEMO-MSG-1',oid:'DEMO-ORDER-1',from:'sistèm',txt:'Commande de démonstration pour les tests.',t:now-500000,sys:true},
+      {id:'DEMO-MSG-2',oid:'DEMO-ORDER-3',from:'demo-courier',txt:'Je suis en route pour vous livrer la commande.',t:now-200000}
+    ]
+  }
+}
+function toast(m){var d=document.createElement('div');d.className='toast';d.textContent=m;document.body.appendChild(d);setTimeout(function(){d.remove()},1800)}
+var BOT_ERROR='',BOT_SUPPORT_USER_ID=null;
+function toggleBot(){BOT_OPEN=!BOT_OPEN;$('#bot-panel').hidden=!BOT_OPEN;if(BOT_OPEN){renderBot();if(me()&&!DEMO)loadSupport()}}
+async function loadSupport(){
+  try{var r=await db.from('support_messages').select('*').order('created_at',{ascending:false}).limit(100);if(r.error)throw r.error;S.support=(r.data||[]).reverse().map(function(x){return{id:x.id,user_id:x.user_id,sender_id:x.sender_id,body:x.body,t:new Date(x.created_at).getTime(),archivedAt:x.archived_at?new Date(x.archived_at).getTime():null}});BOT_ERROR='';if(!BOT_SUPPORT_USER_ID&&S.support.length)BOT_SUPPORT_USER_ID=S.support[S.support.length-1].user_id;renderBot()}
+  catch(e){BOT_ERROR='La messagerie d’assistance nécessite la migration Supabase. Détails : '+(e.message||'table indisponible');renderBot()}
+}
+function botIsCreole(text){return/\b(mwen|kijan|koman|kisa|poukisa|kote|konbyen|eske|kondisyon|itilizasyon|komand|vande|livrezon|kliyan|peye|peyman|pwodwi|tanpri|resevwa|kolis|pousuiv|lajan|pou|pa)\b/.test(text)}
+function botTermsAnswer(isCreole){
+  var common=isCreole?
+    'Lè w kreye kont, ou dwe bay bon enfòmasyon, pwoteje modpas ou epi sèvi ak Banb Haiti legalman ak respè. Vandè yo responsab pou bon jan deskripsyon, foto, pri, kantite ak disponiblite pwodwi yo. Kliyan ak vandè dakò dirèkteman sou kòmand, livrezon, retou ak ranbousman. Peman fèt dirèkteman ant kliyan ak vandè; Banb pa resevwa ni trete peman sa yo. Foto ak mesaj dwe sèvi ak aplikasyon an legalman; fwod oswa abi ka lakòz yo sispann kont lan. ':
+    'En créant un compte, vous devez fournir des informations exactes, protéger votre mot de passe et utiliser Banb Haiti légalement et avec respect. Les vendeurs sont responsables des descriptions, photos, prix, stocks et disponibilités de leurs produits. Clients et vendeurs conviennent directement des commandes, livraisons, retours et remboursements. Les paiements sont effectués directement entre le client et le vendeur; Banb ne les reçoit ni ne les traite. Les photos et messages doivent être utilisés légalement; la fraude ou les abus peuvent entraîner la suspension du compte. ';
+  return common+TERMS_ADDENDUM[isCreole?'ht':'fr'].join(' ')
+}
+function botAnswer(text){
+  var t=String(text||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim(),ht=botIsCreole(t),reply=function(kreyol,francais){return ht?kreyol:francais};
+  if(/condition|term|utilisation|kondisyon|itilizasyon/.test(t))return botTermsAnswer(ht);
+  if(/non reception|non livraison|non livre|pas recu|pas livre|ne livre pas|reclamation|plainte|litige|10 jours|2 mois|pa resevwa|pa jwenn|pa rive|pa livre|pa delivre|koli|pousuiv|jistis/.test(t))return reply('Si ou pa resevwa pake a nan 10 jou apre kòmand lan, fè Banb konn sa epi bay prèv ou genyen. Banb ap egzamine plent lan epi pran mezi aplikasyon an prevwa pou kontakte vandè a ak chèche antant. Banb pa resevwa ni ranbouse lajan an, ni reprann pwodwi a. Si pa gen antant pandan 2 mwa apre 10 jou sa yo, se kliyan an sèlman ki ka pran demach kont vandè a. Banb ka bay prèv peman ak non-resepsyon pake a, men li pa garanti rezilta plent oswa demach legal la.','Si vous ne recevez pas le colis dans les 10 jours suivant la commande, signalez-le à Banb avec les éléments dont vous disposez. Banb examinera le signalement et prendra les mesures prévues dans l’application pour contacter le vendeur et rechercher un accord. Banb ne reçoit ni ne rembourse le paiement et ne reprend pas le produit. Si aucun accord n’est trouvé pendant les deux mois suivant ces 10 jours, seul le client peut engager lui-même une démarche contre le vendeur. Banb peut fournir les preuves qu’il détient du paiement et de la non-réception, sans garantir l’issue de la réclamation ou de la démarche judiciaire.');
+  if(/confirmer|confirmation|confirme|konfime|konfim|reception|received|recu|tout.*(ok|bon)|tout bagay|fini|termine/.test(t))return reply('Anvan ou konfime livrezon oswa kòmand lan fini, verifye ou resevwa pake a ak tout pwodwi yo. Vandè a ak livre a dwe verifye lajan an antre anvan yo konfime peman an. Apre moun ki konsène yo fin konfime kòmand lan fini, Banb sispann suiv li epi li pa aksepte plent sou li nan aplikasyon an.','Avant de confirmer la livraison ou la fin de la commande, vérifiez que vous avez reçu le colis et tous les produits. Le vendeur et le livreur doivent vérifier que le paiement est effectivement reçu avant de le confirmer. Une fois la commande déclarée terminée par les personnes concernées, Banb cesse de la suivre et n’accepte plus de réclamation à son sujet dans l’application.');
+  if(/pai|peye|peyman|moncash|natcash|payer|payment/.test(t))return reply('Peman fèt dirèkteman ant kliyan ak vandè sou MonCash, NatCash oswa yon lòt metòd yo dakò. Banb pa resevwa ni trete peman an. Verifye kòmand lan ak enfòmasyon vandè a, epi tann vandè a konfime peman an.','Le paiement se fait directement entre le client et le vendeur par MonCash, NatCash ou une autre méthode convenue. Banb ne reçoit ni ne traite le paiement. Vérifiez la commande et les coordonnées du vendeur, puis attendez sa confirmation du paiement.');
+  if(/livr|livrezon|courier|delivre|livraison/.test(t))return reply('Apre vandè a fin konfime kòmand lan ak peman an, li ka voye l ak yon livre oswa livre l li menm. Gade seksyon Kòmand oswa Istorik pou suiv estati a.','Après confirmation de la commande et du paiement par le vendeur, celui-ci peut l’assigner à un livreur ou assurer lui-même la livraison. Consultez Commandes ou Historique pour suivre son statut.');
+  if(/taille|size|pointure|gwose/.test(t))return reply('Gwosè ki disponib yo parèt nan detay pwodwi a. Chwazi gwosè a anvan ou mete pwodwi a nan panyen an.','Les tailles disponibles sont affichées dans les détails du produit. Choisissez la taille avant de l’ajouter au panier.');
+  if(/retour|rembours|annuler|anile|cancel/.test(t))return reply('Pou retou oswa ranbousman, kliyan ak vandè a dwe dakò dirèkteman. Banb pa resevwa peman an e li pa ka ranbouse li. Kontakte vandè a oswa asistans lan si gen yon pwoblèm.','Pour un retour ou un remboursement, le client et le vendeur doivent convenir directement des modalités. Banb ne reçoit pas le paiement et ne peut pas le rembourser. Contactez le vendeur ou l’assistance en cas de problème.');
+  if(/commande|komand|achat|achte|panier|order|statut|suivi|swiv/.test(t))return reply('Ou ka wè estati kòmand lan nan seksyon Kòmand. Pa konfime li fini anvan ou verifye ou resevwa tout sa ou te kòmande.','Vous pouvez consulter le statut de votre commande dans la rubrique Commandes. Ne confirmez pas sa réception avant d’avoir vérifié que vous avez tout reçu.');
+  if(/inscription|inscrire|compte|kont|creer|kreye|connexion|connecter|konekte|mot de passe|modpas/.test(t))return reply('Pou kreye kont oswa konekte, chwazi Connexion anlè paj la epi suiv etap yo. Chwazi kalite kont ki koresponn ak aktivite ou.','Pour créer un compte ou vous connecter, choisissez Connexion en haut de la page et suivez les étapes. Sélectionnez le type de compte correspondant à votre activité.');
+  if(/vendeur|vande|boutique|magasin|vendre|vann/.test(t))return reply('Pou vann sou Banb, kreye yon kont Vendeur. Apre administrasyon an fin valide kont lan, ou ka ajoute pwodwi nan seksyon Stock.','Pour vendre sur Banb, créez un compte Vendeur. Après validation de votre compte par l’administration, vous pourrez ajouter des produits dans la rubrique Stock.');
+  if(/produit|pwodwi|catalogue|katalog|recherche|chercher|chache|disponible|disponib/.test(t))return reply('Gade pwodwi yo nan Accueil, sèvi ak rechèch la oswa chwazi yon kategori. Louvri yon pwodwi pou wè pri, deskripsyon ak gwosè ki disponib.','Parcourez les produits depuis Accueil, utilisez la recherche ou choisissez une catégorie. Ouvrez un produit pour voir son prix, sa description et les tailles disponibles.');
+  return''
+}
+function botUnknownAnswer(isLoggedIn,isCreole){
+  return isCreole?'Mwen poko jwenn yon repons egzak pou kesyon sa a. Ekip sipò Banb la ap kontan ede w.'+(isLoggedIn?'':' Pou voye kesyon an bay administrasyon an, konekte sou kont ou dabò.'):'Je n’ai pas encore trouvé de réponse précise à cette question. L’équipe d’assistance Banb pourra vous aider.'+(isLoggedIn?'':' Pour transmettre votre question à l’administration, connectez-vous d’abord à votre compte.');
+}
+function renderBot(){
+  var panel=$('#bot-panel');if(!panel)return;
+  var u=me(),support=(S.support||[]).filter(function(x){return !x.archivedAt}),people={};support.forEach(function(x){people[x.user_id]=true});
+  if(u&&u.role=='admin'&&!BOT_SUPPORT_USER_ID&&support.length)BOT_SUPPORT_USER_ID=support[support.length-1].user_id;
+  var list=support.filter(function(x){return !!u&&(u.role=='admin'?x.user_id==BOT_SUPPORT_USER_ID:x.user_id==u.id)});
+  panel.innerHTML='<div class="row" style="justify-content:space-between"><b>Assistant Banb Haiti</b><button class="b s" onclick="toggleBot()">✕</button></div><p class="mu">Réponses automatiques pour les questions fréquentes. Pour une autre question, envoyez un message à l’administration.</p><div class="row" style="flex-wrap:wrap"><button class="b s" onclick="askBot(\'Comment payer ?\')">Paiement</button><button class="b s" onclick="askBot(\'Où est ma commande ?\')">Commandes</button><button class="b s" onclick="askBot(\'Comment suivre la livraison ?\')">Livraison</button><button class="b s" onclick="askBot(\'Quelles tailles ?\')">Tailles</button></div>'+((u&&u.role=='admin'&&Object.keys(people).length)?'<label>Conversation à traiter</label><select onchange="BOT_SUPPORT_USER_ID=this.value;renderBot()">'+Object.keys(people).map(function(id){return '<option value="'+esc(id)+'" '+(id==BOT_SUPPORT_USER_ID?'selected':'')+'>'+esc(U(id).name||id)+'</option>'}).join('')+'</select>':'')+'<div class="bot-log">'+list.map(function(x){var sender=U(x.sender_id);return '<div class="bot-line '+(x.sender_id==S.me?'user':'')+'"><b>'+esc(sender.name|| (x.sender_id==x.user_id?'Client':'Administration'))+':</b> '+esc(x.body)+(u&&u.role=='admin'?'<br><button class="b s" onclick="archiveSupportMessage(\''+x.id+'\')">Achive mesaj</button>':'')+'</div>'}).join('')+(BOT_LOG.map(function(x){return '<div class="bot-line '+(x.from=='user'?'user':'')+'">'+esc(x.text)+'</div>'}).join('')||'')+'</div>'+(BOT_ERROR?'<p class="er">'+esc(BOT_ERROR)+'</p>':'')+'<div class="row"><input id="bot-input" maxlength="2000" placeholder="Écrivez votre question…" onkeydown="if(event.key===\'Enter\'){event.preventDefault();sendBot()}"><button class="b" onclick="sendBot()">Envoyer</button></div><p class="er" id="bot-error"></p>';
+  panel.querySelectorAll('button').forEach(function(button){if(button.textContent==='Achive mesaj')button.textContent='Archiver ce message'})
+}
+function askBot(text){var answer=botAnswer(text);BOT_LOG.push({from:'user',text:text});BOT_LOG.push({from:'bot',text:answer||botUnknownAnswer(!!me(),botIsCreole(text.toLowerCase()))});renderBot()}
+function sendBot(){
+  var input=$('#bot-input'),text=input&&input.value.trim();if(!text)return;
+  var answer=botAnswer(text);BOT_LOG.push({from:'user',text:text});
+  if(answer){BOT_LOG.push({from:'bot',text:answer});renderBot();return}
+  var u=me(),normalized=text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();BOT_LOG.push({from:'bot',text:botUnknownAnswer(!!u,botIsCreole(normalized))});
+  if(!u){renderBot();return}
+  if(DEMO){S.support=S.support||[];S.support.push({id:uid(),user_id:u.role=='admin'?(BOT_SUPPORT_USER_ID||u.id):u.id,sender_id:u.id,body:text,t:Date.now()});save();renderBot();return}
+  if(u.role=='admin'&&!BOT_SUPPORT_USER_ID){renderBot();$('#bot-error').textContent='Choisissez une conversation avant de répondre.';return}
+  db.from('support_messages').insert({user_id:u.role=='admin'?BOT_SUPPORT_USER_ID:u.id,sender_id:u.id,body:text}).then(function(r){if(r.error)throw r.error;return loadSupport()}).catch(function(e){BOT_ERROR='Impossible d’envoyer le message : '+(e.message||'erreur Supabase');renderBot()})
+}
+var nativeApp=new URLSearchParams(window.location.search).get('native')==='1';
+function showInstallGuide(){
+  if($('#install-guide'))return;
+  var d=document.createElement('div');d.className='ov';d.id='install-guide';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-labelledby','install-guide-title');
+  d.onclick=function(e){if(e.target===d)d.remove()};
+  d.innerHTML='<div class="bx install-dialog"><button class="b s" style="float:right" onclick="document.getElementById(\'install-guide\').remove()">Fermer</button><h2 id="install-guide-title">Installer l’application Banb</h2><p><b>Android :</b> ouvrez Banb dans Chrome, touchez le menu ⋮, puis choisissez « Installer l’application » ou « Ajouter à l’écran d’accueil ».</p><p><b>Windows :</b> ouvrez Banb dans Microsoft Edge ou Chrome, puis utilisez l’icône d’installation dans la barre d’adresse ou l’option d’installation du menu.</p><p><b>iPhone ou iPad :</b> ouvrez le site dans Safari, touchez « Partager », puis « Sur l’écran d’accueil ».</p><p class="mu">Les installateurs natifs Android (.apk) et Windows (.exe) ne sont pas encore disponibles. L’installation proposée ici est celle de la version Web; une connexion Internet reste nécessaire pour les produits, les commandes et les messages.</p></div>';
+  document.body.appendChild(d)
+}
+function installApp(){showInstallGuide()}
+function initPwaInstall(){
+  var button=$('#installAppBtn');
+  if(nativeApp){button.hidden=true;return}
+  if('serviceWorker' in navigator){
+    var register=function(){};
+    if(document.readyState==='complete')register();else window.addEventListener('load',register,{once:true})
+  }
+}
+function shop(){
+  var l=S.products.filter(function(p){var v=U(p.vid);return p.q>0&&(!S.me||v.ok||!v.phone)&&(CAT=='Tout'||p.cat==CAT)&&(!Q||(p.name+' '+p.desc).toLowerCase().indexOf(Q.toLowerCase())>=0)});
+  return '<div class="hero"><h2>Achetez local</h2><p>Découvrez les produits haïtiens et faites-vous livrer rapidement.</p></div><input placeholder="Rechercher un produit…" value="'+esc(Q)+'" onchange="Q=this.value;render()"><div class="chips">'+['Tout'].concat(CATS).map(function(c){return '<button class="'+(c==CAT?'on':'')+'" onclick="CAT=\''+c+'\';render()">'+c+'</button>'}).join('')+'</div>'+(l.length?'<div class="pg">'+l.map(function(p){return '<div class="pt"><img loading="lazy" onclick="det(\''+p.id+'\')" src="'+esc(p.img)+'"><div class="pi"><div class="pn">'+esc(p.name)+'</div><div class="pr">'+money(p.price)+'</div>'+(p.sizes.length?'<button class="b" onclick="det(\''+p.id+'\')">Choisir une taille</button>':'<button class="b" onclick="add(\''+p.id+'\',1)">+ Panier</button><button class="b s" onclick="det(\''+p.id+'\')">Détails</button>')+'</div></div>'}).join('')+'</div>':'<p class="mu">Aucun produit ne correspond à votre recherche.</p>')
+}
+function det(id){
+  var p=S.products.find(function(x){return x.id==id});if(!p)return;
+  var v=U(p.vid),similar=S.products.filter(function(x){if(x.id==p.id||x.q<1)return false;var a=p.name.toLowerCase().split(/[^a-zà-ÿ0-9]+/).filter(function(t){return t.length>2}),b=x.name.toLowerCase().split(/[^a-zà-ÿ0-9]+/);return x.cat==p.cat||a.some(function(t){return b.indexOf(t)>=0})}).slice(0,4);
+  if($('#ov'))$('#ov').remove();
+  var d=document.createElement('div');d.className='ov';d.id='ov';d.onclick=function(e){if(e.target===d)d.remove()};
+  d.innerHTML='<div class="bx"><div class="zw"><img src="'+esc(p.img)+'" alt="'+esc(p.name)+'" onclick="this.classList.toggle(\'z\')"></div><div><button class="b s" style="float:right" onclick="document.getElementById(\'ov\').remove()">✕ Fermer</button><h2>'+esc(p.name)+'</h2><p style="font-size:1.4rem;font-weight:700;color:#111;margin:0">'+money(p.price)+'</p><p class="mu">'+esc(p.cat||'')+' · '+p.q+' en stock</p><p>'+esc(p.desc)+'</p><p class="mu">Vendeur : '+esc(v.biz||v.name)+'</p>'+(p.sizes.length?'<label>Taille</label><select id="ds">'+p.sizes.map(function(s){return '<option value="'+esc(s)+'">'+esc(s)+'</option>'}).join('')+'</select>':'')+'<label>Quantité</label><input id="dq" type="number" min="1" max="'+p.q+'" value="1" style="width:90px"><br><button class="b" onclick="dadd(\''+p.id+'\',0)">Ajouter au panier</button><button class="b s" onclick="dadd(\''+p.id+'\',1)">Acheter maintenant</button><p class="mu">Paiement manuel : MonCash, NatCash ou autre méthode convenue avec le vendeur, après validation.</p>'+(similar.length?'<hr><h3>Produits similaires</h3><div class="similar-grid">'+similar.map(function(x){return '<button onclick="det(\''+x.id+'\')"><img src="'+esc(x.img)+'" alt=""><b>'+esc(x.name)+'</b><br><span class="mu">'+money(x.price)+'</span></button>'}).join('')+'</div>':'')+'</div></div>';
+  document.body.appendChild(d)
+}
+function dadd(id,now){var q=Math.max(1,parseInt($('#dq').value)||1),s=$('#ds')?$('#ds').value:'';$('#ov').remove();add(id,q,s);if(now)go('Panier')}
+function add(pid,n,size){
+  var p=S.products.find(function(x){return x.id==pid}),c=S.cart.find(function(x){return x.pid==pid&&(x.size||'')==(size||'')});
+  if(!p||p.q<1)return toast('Produit indisponible.');
+  if(p.sizes.length&&!size)return det(pid);
+  var totalForProduct=S.cart.filter(function(x){return x.pid==pid}).reduce(function(total,x){return total+x.qty},0);
+  if(totalForProduct+n>p.q)return toast('Stock limité : '+p.q);
+  if(c){if(c.qty+n>p.q)return toast('Stock limité : '+p.q);c.qty+=n}else S.cart.push({pid:pid,qty:Math.min(n,p.q),size:size||''});
+  toast('Ajouté au panier');render()
+}
+function cq(pid,d,size){var c=S.cart.find(function(x){return x.pid==pid&&(x.size||'')==(size||'')}),p=S.products.find(function(x){return x.id==pid});if(!c||!p)return;if(c.qty+d>p.q)return toast('Stock limité : '+p.q);c.qty+=d;if(c.qty<1)S.cart=S.cart.filter(function(x){return x!==c});render()}
+function cqAt(i,d){var c=S.cart[i],p=c&&S.products.find(function(x){return x.id==c.pid});if(!c||!p)return;var total=S.cart.filter(function(x){return x.pid==c.pid}).reduce(function(n,x){return n+x.qty},0);if(total+d>p.q)return toast('Stock limité : '+p.q);c.qty+=d;if(c.qty<1)S.cart.splice(i,1);render()}
+function cart(u){
+  S.cart=S.cart.filter(function(c){return S.products.some(function(p){return p.id==c.pid})});
+  if(!S.cart.length)return '<div class="card"><h2>Panier ou vid</h2><p class="mu">Ajoute kèk pwodwi pou kòmanse.</p><button class="b" onclick="go(\'Akèy\')">Kontinye achte</button></div>';
+  var tot=0,h=S.cart.map(function(c,i){var p=S.products.find(function(x){return x.id==c.pid});tot+=p.price*c.qty;return '<div class="card ci"><img src="'+esc(p.img)+'"><div style="flex:1"><h3>'+esc(p.name)+'</h3><div class="mu">'+esc(U(p.vid).biz||U(p.vid).name)+' · '+money(p.price)+(c.size?' · Taille : '+esc(c.size):'')+'</div><div class="row" style="margin-top:6px"><button class="b s" onclick="cqAt('+i+',-1)">-</button><b>'+c.qty+'</b><button class="b s" onclick="cqAt('+i+',1)">+</button></div></div><b>'+money(p.price*c.qty)+'</b></div>'}).join('');
+  return '<h2>Mon panier</h2>'+h+'<div class="card"><h3>Total : '+money(tot)+'</h3><label>Moyen de paiement préféré (paiement manuel au vendeur)</label><select id="paymentChoice" onchange="PAYMENT=this.value;render()"><option '+(PAYMENT=='MonCash'?'selected':'')+'>MonCash</option><option '+(PAYMENT=='NatCash'?'selected':'')+'>NatCash</option><option '+(PAYMENT=='Autre'?'selected':'')+'>Autre</option></select>'+(PAYMENT=='Autre'?'<label>Précisez le moyen convenu</label><input id="paymentOther" value="'+esc(PAY_OTHER)+'" maxlength="60" onchange="PAY_OTHER=this.value">':'')+'<p class="mu">Le paiement n’est pas traité dans l’application. Le vendeur confirme la méthode et les coordonnées après validation. Chaque vendeur reçoit une commande séparée.</p><button class="b" onclick="checkout()">'+(u?'Passer la commande':'Connectez-vous pour commander')+'</button><button class="b s" onclick="go(\'Akèy\')">Continuer mes achats</button></div>'
+}
+async function checkout(){
+  var u=me();
+  if(!u){NX='Panier';V='Konekte';AM=false;return render()}
+  if(u.role!='kliyan')return toast('Seuls les comptes clients peuvent commander.');
+  if(!S.cart.length)return toast('Votre panier est vide.');
+  var paymentInput=$('#paymentOther'),paymentMethod=PAYMENT=='Autre'?(paymentInput?paymentInput.value:PAY_OTHER).trim():PAYMENT;
+  if(!paymentMethod)return toast('Précisez le moyen de paiement convenu avec le vendeur.');
+  if(DEMO){
+    var demoBy={};
+    for(var j=0;j<S.cart.length;j++){var dc=S.cart[j],dp=S.products.find(function(x){return x.id==dc.pid});    if(!dp||dp.q<dc.qty)return toast('Stock insuffisant pour '+(dp?dp.name:'ce produit'));(demoBy[dp.vid]=demoBy[dp.vid]||[]).push({p:dp,qty:dc.qty,size:dc.size||''})}
+    Object.keys(demoBy).forEach(function(v){var items=demoBy[v].map(function(x){x.p.q-=x.qty;return{pid:x.p.id,name:x.p.name,price:x.p.price,qty:x.qty,size:x.size,img:x.p.img}}),total=items.reduce(function(a,i){return a+i.price*i.qty},0),id='DEMO-ORDER-'+uid();S.orders.push({id:id,code:'DEMO-'+uid(),cid:u.id,vid:v,items:items,total:total,paymentMethod:paymentMethod,st:'nouvo',t:Date.now(),lid:null});sys(id,'Nouvelle commande de démonstration : '+its({items:items})+'.','sistèm')});
+    S.cart=[];toast('Commande enregistrée sur cet appareil');go('Komand');return
+  }
+  try{
+    var r=await db.rpc('place_order',{cart:S.cart.map(function(c){return{pid:c.pid,qty:c.qty,size:c.size||null}}),payment_method:paymentMethod});
+    if(r.error)throw r.error;
+    S.cart=[];save();toast('Commande transmise au vendeur');await loadRemote();go('Komand')
+  }catch(e){actionError(e)}
+}
+function normPhone(raw){
+  var t=String(raw||'').trim(),d=t.replace(/\D/g,'');
+  if(d.indexOf('00')===0)d=d.slice(2);
+  if(t.charAt(0)!=='+'&&d.length===8)d='509'+d;
+  if(t.charAt(0)==='+'&&d.indexOf('509')!==0)return d.length>=8&&d.length<=15?'+'+d:null;
+  return /^509\d{8}$/.test(d)?'+'+d:null
+}
+function profEditCard(u){
+  var biz=(u.role=='vande'||u.role=='livre')?'<label>Nom de l’entreprise'+(u.role=='livre'?' (facultatif)':'')+'</label><input id="ep-biz" value="'+esc(u.biz)+'">':'';
+  return '<div class="card"><h2>Modifier mes informations</h2><label>Nom complet</label><input id="ep-name" value="'+esc(u.name)+'"><label>Numéro de téléphone</label><input id="ep-phone" type="tel" value="'+esc(u.phone)+'"><label>Adresse e-mail</label><input id="ep-email" type="email" value="'+esc(u.email)+'"><label>Adresse</label><input id="ep-addr" value="'+esc(u.addr)+'">'+biz+'<p class="er" id="ep-msg"></p><button class="b" onclick="saveProfileInfo()">Enregistrer les modifications</button><p class="mu">Si vous changez l’adresse e-mail, un lien de confirmation sera envoyé à la nouvelle adresse.</p></div>'
+}
+async function saveProfileInfo(){
+  var u=me(),msg=$('#ep-msg'),name=$('#ep-name').value.trim(),phoneRaw=$('#ep-phone').value.trim(),email=$('#ep-email').value.trim(),addr=$('#ep-addr').value.trim(),bizEl=$('#ep-biz');
+  if(!name||!phoneRaw||!email)return msg.textContent='Le nom, le téléphone et l’e-mail sont obligatoires.';
+  var phone=normPhone(phoneRaw);
+  if(!phone)return msg.textContent='Numéro invalide. Exemple : 3700 1234 ou +509 3700 1234.';
+  var patch={name:name,phone:phone,addr:addr};if(bizEl)patch.biz=bizEl.value.trim();
+  if(DEMO){u.name=name;u.phone=phone;u.email=email;u.addr=addr;if(bizEl)u.biz=patch.biz;render();toast('Informations enregistrées.');return}
+  try{
+    var r=await db.from('profiles').update(patch).eq('id',S.me);if(r.error)throw r.error;
+    var changed=email.toLowerCase()!==(u.email||'').toLowerCase();
+    if(changed){var e=await db.auth.updateUser({email:email},{emailRedirectTo:window.location.origin});if(e.error)throw e.error}
+    await loadRemote();
+    toast(changed?'Confirmez le lien envoyé par e-mail.':'Informations enregistrées.')
+  }catch(x){actionError(x,'ep-msg')}
+}
+function notifCard(u){
+  return '<div class="card"><h2>Notifications automatiques</h2><p class="mu">Recevez un message à chaque nouvelle commande, changement de statut ou nouveau message, au numéro : <b>'+esc(u.phone||'—')+'</b></p><label><input type="checkbox" id="nt-wa" style="width:auto" '+(u.nw?'checked':'')+'> WhatsApp</label><br><label><input type="checkbox" id="nt-sms" style="width:auto" '+(u.ns?'checked':'')+'> SMS</label><p class="er" id="nt-msg"></p><button class="b" onclick="saveNotifPrefs()">Enregistrer</button><p class="mu">En cochant, vous acceptez de recevoir ces messages. Vous pouvez les arrêter à tout moment.</p></div>'
+}
+async function saveNotifPrefs(){
+  var u=me(),wa=$('#nt-wa').checked,sms=$('#nt-sms').checked,msg=$('#nt-msg');
+  if((wa||sms)&&!normPhone(u.phone))return msg.textContent='Enregistrez d’abord un numéro de téléphone valide dans « Modifier mes informations ».';
+  if(DEMO){u.nw=wa;u.ns=sms;render();toast('Préférences enregistrées.');return}
+  try{var r=await db.from('profiles').update({notify_whatsapp:wa,notify_sms:sms}).eq('id',S.me);if(r.error)throw r.error;await loadRemote();toast('Préférences enregistrées.')}catch(e){actionError(e,'nt-msg')}
+}
+function shrinkImage(file,maxSide,quality){return new Promise(function(resolve,reject){var url=URL.createObjectURL(file),i=new Image();i.onload=function(){var k=Math.min(1,maxSide/Math.max(i.width,i.height)),c=document.createElement('canvas');c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);c.getContext('2d').drawImage(i,0,0,c.width,c.height);URL.revokeObjectURL(url);c.toBlob(function(b){b?resolve(b):reject(new Error('Réduction de la photo impossible.'))},'image/jpeg',quality)};i.onerror=function(){URL.revokeObjectURL(url);reject(new Error('Photo illisible. Utilisez une image JPEG, PNG ou WebP.'))};i.src=url})}
+initPwaInstall();boot();
+</script>
+</body>
+</html>
