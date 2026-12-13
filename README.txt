@@ -20,4 +20,9 @@ the app. Clients, vendors and couriers can see locations only for active
 orders they participate in; administrators can see all saved locations.
 Each person must allow GPS and save/share their position for it to appear.
 
+For Cloudflare Pages, add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID
+under GitHub repository Settings > Secrets and variables > Actions.
+The token needs Cloudflare Pages edit access. Pushing to main then deploys
+the app at https://banb-haiti-app.pages.dev.
+
 Never put a Supabase secret/service-role key in the browser app.

@@ -1,0 +1,17 @@
+{
+  "name": "Banb Haiti",
+  "short_name": "Banb",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f6f6",
+  "theme_color": "#f0e2c7",
+  "icons": [
+    {
+      "src": "/icon.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
