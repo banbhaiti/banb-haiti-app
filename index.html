@@ -116,6 +116,38 @@ function accRemember(session,p){
   accSave(l)
 }
 function accForget(id){accSave(accList().filter(function(a){return a.id!==id}))}
+function openAccountSwitchPrompt(account,message){
+  var old=$('#account-switch-prompt');if(old)old.remove();
+  var overlay=document.createElement('div');overlay.className='ov';overlay.id='account-switch-prompt';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');
+  overlay.innerHTML='<div class="bx" style="display:block;max-width:480px"><h2>Changer de compte</h2><p>Reconnectez-vous au compte <b>'+esc(account.email||account.name||'sélectionné')+'</b>.</p><label for="account-switch-password">Mot de passe</label><input id="account-switch-password" type="password" autocomplete="current-password"><p class="er" id="account-switch-error">'+esc(message||'')+'</p><button class="b" id="account-switch-submit" type="button">Se connecter</button><button class="b s" id="account-switch-cancel" type="button">Annuler</button></div>';
+  document.body.appendChild(overlay);
+  $('#account-switch-submit').addEventListener('click',function(){completeAccountSwitch(account.id)});
+  $('#account-switch-password').addEventListener('keydown',function(event){if(event.key==='Enter'){event.preventDefault();completeAccountSwitch(account.id)}});
+  $('#account-switch-cancel').addEventListener('click',function(){overlay.remove()});
+  $('#account-switch-password').focus()
+}
+async function completeAccountSwitch(id){
+  var account=accList().find(function(x){return x.id===id}),password=$('#account-switch-password'),error=$('#account-switch-error'),button=$('#account-switch-submit');
+  if(!account||!password||!error||!button)return;
+  if(!password.value)return error.textContent='Saisissez le mot de passe de ce compte.';
+  button.disabled=true;error.textContent='Connexion en cours…';
+  try{
+    var result=await db.auth.signInWithPassword({email:account.email,password:password.value});
+    if(result.error)throw result.error;
+    if(!result.data||!result.data.user||result.data.user.id!==id){
+      var signedOut=await db.auth.signOut();if(signedOut.error)throw signedOut.error;
+      throw new Error('Le compte connecté ne correspond pas au compte sélectionné.')
+    }
+    await loadRemote();
+    if(S.me!==id)throw new Error('Le compte sélectionné n’a pas pu être chargé.');
+    var selected=me();V={kliyan:'Akèy',vande:'Stock',livre:'Livrezon',admin:'Itilizatè'}[selected&&selected.role]||'Akèy';
+    var overlay=$('#account-switch-prompt');if(overlay)overlay.remove();
+    render();toast('Compte changé.')
+  }catch(e){
+    console.error(e);error.textContent='Impossible de changer de compte : '+(e.message||'erreur de connexion.');
+    button.disabled=false;password.value=''
+  }
+}
 if(db)db.auth.onAuthStateChange(function(ev,sess){
   if(!sess||!sess.user||(ev!=='TOKEN_REFRESHED'&&ev!=='SIGNED_IN'))return;
   var l=accList(),a=l.find(function(x){return x.id===sess.user.id});
@@ -277,12 +309,7 @@ async function refreshApp(){
   try{await loadRemote();toast('Données actualisées.')}catch(e){actionError(e)}
 }
 function money(n){return Number(n).toLocaleString('fr-FR')+' G'}
-function img(f,cb){var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var c=document.createElement('canvas'),k=Math.min(1,400/i.width);c.width=i.width*k;c.height=i.height*k;c.getContext('2d').drawImage(i,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.7))};i.src=r.result};r.readAsDataURL(f)}
-async function uploadProductPhoto(dataUrl){
-  var blob=await fetch(dataUrl).then(function(response){return response.blob()}),path=S.me+'/'+Date.now()+'-'+uid()+'.jpg',storage=db.storage.from('product-images'),uploaded=await storage.upload(path,blob,{contentType:'image/jpeg',upsert:false});
-  if(uploaded.error)throw uploaded.error;
-  return{path:path,url:storage.getPublicUrl(path).data.publicUrl}
-}
+function img(f,cb){var r=new FileReader();r.onload=function(){var i=new Image();i.onload=function(){var c=document.createElement('canvas'),k=Math.min(1,400/Math.max(i.width,i.height));c.width=Math.round(i.width*k);c.height=Math.round(i.height*k);c.getContext('2d').drawImage(i,0,0,c.width,c.height);cb(c.toDataURL('image/jpeg',.7))};i.src=r.result};r.readAsDataURL(f)}
 var ST={nouvo:['Nouvelle','wa'],valide:['Validée, en attente de paiement',''],peye_kliyan:['Paiement déclaré par le client','wa'],peye:['Paiement confirmé','ok'],livrezon:['En cours de livraison','ok'],livre:['Livrée','ok'],anile:['Annulée','']};
 var NAV={kliyan:['Akèy','Panier','Komand','Mesaj','Mwen'],vande:['Stock','Komand','Mesaj','Istorik','Mwen'],livre:['Livrezon','Mesaj','Istorik','Mwen'],admin:['Itilizatè','Produits','Komand','Mesaj','Achiv admin','Mwen']};
 function viewLabel(view){return{Akèy:'Accueil',Panier:'Panier',Komand:'Commandes',Mesaj:'Messages',Mwen:'Mon profil',Itilizatè:'Utilisateurs',Achiv:'Archives administrateur',Produits:'Produits',Stock:'Stock',Livrezon:'Livraison',Istorik:'Historique','Achiv admin':'Archives administrateur'}[view]||view}
@@ -416,10 +443,8 @@ function addP(){
   if(!n||!pr||!(q>=0)||!f)return $('#pe').textContent='Remplissez tous les champs et ajoutez une photo.';
   img(f,async function(d){
     if(DEMO){var demoUser=me();S.products.push({id:'DP'+uid(),vid:S.me,vendor_name:demoUser.biz||demoUser.name,name:n,price:pr,q:q,desc:$('#pd').value.trim(),cat:$('#pc').value,img:d,sizes:sizes});render();return}
-    var image;
-    try{image=await uploadProductPhoto(d)}catch(e){actionError(e,'pe');return}
-    var u=me(),r=await db.from('products').insert({vendor_id:S.me,vendor_name:u.biz||u.name,name:n,price:pr,qty:q,descr:$('#pd').value.trim(),cat:$('#pc').value,img:image.url,sizes:sizes}).select().single();
-    if(r.error){var cleanup=await db.storage.from('product-images').remove([image.path]);if(cleanup.error)console.error(cleanup.error);actionError(r.error,'pe');return}
+    var u=me(),r=await db.from('products').insert({vendor_id:S.me,vendor_name:u.biz||u.name,name:n,price:pr,qty:q,descr:$('#pd').value.trim(),cat:$('#pc').value,img:d,sizes:sizes}).select().single();
+    if(r.error){actionError(r.error,'pe');return}
     try{await loadRemote()}catch(e){actionError(e,'pe')}
   })
 }
@@ -606,15 +631,21 @@ async function addAccount(){
 }
 async function switchAccount(id){
   var a=accList().find(function(x){return x.id===id});if(!a)return;
+  if(!a.access_token||!a.refresh_token){
+    openAccountSwitchPrompt(a,'La session enregistrée a expiré.');
+    return
+  }
   try{
     var r=await db.auth.setSession({access_token:a.access_token,refresh_token:a.refresh_token});
     if(r.error||!r.data||!r.data.session)throw (r.error||new Error('Session expirée'));
-    if(V=='Konekte')V='Akèy';
-    await loadRemote();toast('Compte changé.')
+    if(r.data.session.user.id!==id)throw new Error('La session reçue ne correspond pas au compte sélectionné.');
+    await loadRemote();
+    if(S.me!==id)throw new Error('Le compte sélectionné n’a pas pu être chargé.');
+    var account=me();V={kliyan:'Akèy',vande:'Stock',livre:'Livrezon',admin:'Itilizatè'}[account&&account.role]||'Akèy';
+    render();toast('Compte changé.')
   }catch(e){
-    console.error(e);accForget(id);
-    toast('La session de ce compte a expiré. Reconnectez-vous avec son e-mail et son mot de passe.');
-    if(!S.me){V='Konekte';AM=false;render()}else render()
+    console.error(e);
+    openAccountSwitchPrompt(a,'La session enregistrée ne fonctionne plus ('+(e.message||'session absente')+').')
   }
 }
 function forgetAccount(id){
@@ -791,7 +822,7 @@ function initPwaInstall(){
   var button=$('#installAppBtn');
   if(nativeApp){button.hidden=true;return}
   if('serviceWorker' in navigator){
-    var register=function(){};
+    var register=function(){if(window.location.protocol==='file:')return;navigator.serviceWorker.register('/sw.js').catch(function(error){console.error('Échec de l’enregistrement du service worker de Banb.',error)})};
     if(document.readyState==='complete')register();else window.addEventListener('load',register,{once:true})
   }
 }
