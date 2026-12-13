@@ -570,7 +570,13 @@ async function saveOrderEdit(){
   try{var r=await db.rpc('update_order_items',{order_id:o.id,cart:EDIT_CART.map(function(c){return{pid:c.pid,qty:c.qty,size:c.size||null}})});if(r.error)throw r.error;closeOrderEditor();await loadRemote();toast('Commande modifiée.')}catch(e){actionError(e,'edit-error')}
 }
 function ago(ts){if(!ts)return '';var m=Math.round((Date.now()-new Date(ts).getTime())/60000);return m<1?'à l’instant':m<60?'il y a '+m+' min':m<1440?'il y a '+Math.round(m/60)+' h':'il y a '+Math.round(m/1440)+' j'}
-function loc(x){return x.pos?' · <a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat='+x.pos.lat+'&mlon='+x.pos.lng+'#map=17/'+x.pos.lat+'/'+x.pos.lng+'">GPS</a> · <a target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination='+x.pos.lat+','+x.pos.lng+'">Itinéraire</a>'+(x.posAt?' <span class="mu">('+ago(x.posAt)+(x.acc?' · ±'+Math.round(x.acc)+' m':'')+')</span>':''):''}
+function loc(x){
+  if(!x||!x.pos)return '';
+  var lat=Number(x.pos.lat),lng=Number(x.pos.lng);
+  if(!Number.isFinite(lat)||!Number.isFinite(lng)||lat < -90||lat > 90||lng < -180||lng > 180)return '';
+  var coords=lat+','+lng,label=esc(x.name||'utilisateur');
+  return ' <a class="b s" target="_blank" rel="noopener noreferrer" aria-label="Localiser '+label+' sur la carte" href="https://www.google.com/maps/search/?api=1&query='+coords+'">📍 GPS</a> <a class="b s" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/dir/?api=1&destination='+coords+'">Itinéraire</a>'+(x.posAt?' <span class="mu">('+ago(x.posAt)+(x.acc?' · ±'+Math.round(x.acc)+' m':'')+')</span>':'')
+}
 function mine(u){return S.orders.filter(function(o){return !o.archivedAt&&(u.role=='admin'||o.cid==u.id||o.vid==u.id||o.lid==u.id)}).sort(function(a,b){return b.t-a.t})}
 function setOrderFilter(group,id){if(group=='history')HISTORY_ORDER_FILTER=id;else ACTIVE_ORDER_FILTER=id;render()}
 var ORDER_Q='';
@@ -750,7 +756,7 @@ async function clearGps(){
 }
 function adm(u){
   var l=S.users.filter(function(x){return x.role!='admin'});
-  return '<h2>Utilisateurs</h2>'+(l.map(function(x){return '<div class="card"><div class="row" style="justify-content:space-between"><h3>'+esc(x.name)+' <span class="tag">'+roleLabel(x.role)+'</span></h3><span class="tag '+(x.ok?'ok':'wa')+'">'+(x.ok?'Validé':'En attente')+'</span></div><p class="mu">'+esc(x.phone)+(x.email?' · '+esc(x.email):'')+(x.biz?'<br>Entreprise : '+esc(x.biz):'')+(x.idn?'<br>Pièce d’identité : '+esc(x.idn):'')+(x.addr?'<br>Adresse : '+esc(x.addr):'')+'</p>'+(x.photo?'<img src="'+esc(x.photo)+'" alt="Photo du compte" style="width:70px;height:70px;border-radius:8px;object-fit:cover"><br>':'')+'<button class="b'+(x.ok?' d':'')+'" onclick="tog(\''+x.id+'\')">'+(x.ok?'Suspendre le compte':'Valider le compte')+'</button></div>'}).join('')||'<p class="mu">Aucun utilisateur.</p>')
+  return '<h2>Utilisateurs</h2>'+(l.map(function(x){  return '<div class="card"><div class="row" style="justify-content:space-between"><h3>'+esc(x.name)+' <span class="tag">'+roleLabel(x.role)+'</span></h3><span class="tag '+(x.ok?'ok':'wa')+'">'+(x.ok?'Validé':'En attente')+'</span></div><p class="mu">'+esc(x.phone)+loc(x)+(x.email?' · '+esc(x.email):'')+(x.biz?'<br>Entreprise : '+esc(x.biz):'')+(x.idn?'<br>Pièce d’identité : '+esc(x.idn):'')+(x.addr?'<br>Adresse : '+esc(x.addr):'')+'</p>'+(x.photo?'<img src="'+esc(x.photo)+'" alt="Photo du compte" style="width:70px;height:70px;border-radius:8px;object-fit:cover"><br>':'')+'<button class="b'+(x.ok?' d':'')+'" onclick="tog(\''+x.id+'\')">'+(x.ok?'Suspendre le compte':'Valider le compte')+'</button></div>'}).join('')||'<p class="mu">Aucun utilisateur.</p>')
 }
 function productsAdmin(){
   return '<h2>Catalogue des produits</h2><p class="mu">Vue de contrôle des produits publiés. Ouvrez les détails pour vérifier les photos, tailles, prix et vendeur.</p>'+(S.products.map(function(p){return '<div class="card row"><img src="'+esc(p.img)+'" alt="" style="width:76px;height:76px;object-fit:cover;border-radius:10px"><div style="flex:1"><b>'+esc(p.name)+'</b><br><span class="mu">'+money(p.price)+' · '+esc(p.cat)+' · '+p.q+' en stock · '+esc(U(p.vid).biz||U(p.vid).name)+'</span></div><button class="b s" onclick="det(\''+p.id+'\')">Détails</button></div>'}).join('')||'<p class="mu">Aucun produit.</p>')
